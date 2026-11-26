@@ -93,3 +93,10 @@ export const badge = () => brut(`<svg class="badge-svg" viewBox="0 0 200 200" ar
   <circle cx="100" cy="86" r="58" fill="none" stroke="#B0C038" stroke-width="6" stroke-dasharray="6 9"/>
   <image href="/assets/images/logo/avocat.png" x="64" y="40" width="72" height="86"/>
 </svg>`);
+
+/** Cœur du Mois du Kèr : un cœur qui bat, traversé d'une ligne de pouls. */
+export const coeurKer = () => brut(`<svg class="coeur-svg" viewBox="0 0 200 170" aria-hidden="true" focusable="false">
+  <g class="coeur-bat"><path d="M100 156 C 40 118, 14 82, 22 52 C 30 22, 74 14, 100 46 C 126 14, 170 22, 178 52 C 186 82, 160 118, 100 156 Z" fill="#D02860"/>
+  <path d="M60 46 C 66 34, 78 30, 88 34" stroke="#F2A3BC" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path class="coeur-pouls" d="M6 92 H 58 L 70 70 L 84 118 L 98 54 L 112 104 L 122 92 H 194" stroke="#FBF6EA" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg>`);

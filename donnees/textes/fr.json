@@ -24,7 +24,8 @@
     "pezIci": "Ki sa nou lé ? Pez ici",
     "voirProjet": "Voir le projet",
     "touteLequipe": "Toute l'équipe",
-    "actionBarre": "Faire une demande"
+    "actionBarre": "Faire une demande",
+    "glisser": "Faites glisser →"
   },
   "pages": {
     "accueil": {
@@ -271,7 +272,6 @@
     },
     "demande": {
       "titre": "Votre demande, en trois étapes",
-      "etapes": "1. Pour qui · 2. Quoi · 3. Vos coordonnées",
       "etape1": "Pour qui ?",
       "etape2": "Quelle animation ?",
       "etape3": "Vos coordonnées",

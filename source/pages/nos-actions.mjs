@@ -1,7 +1,7 @@
 /* Nos actions. Ouverture scindée : titre à gauche, mosaïque des formats à droite. Puis les publics (liste),
    les formats en détail, le vélo à smoothie, les thèmes, le dépistage, l'appel. */
 import { html } from '../../outils/gabarit.mjs';
-import { velo } from '../gabarits/dessins.mjs';
+import { velo, fruit } from '../gabarits/dessins.mjs';
 import { appel, ligne } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'nos-actions', fichier: 'nos-actions', imagePartage: 'grok/format-atelier-culinaire-960.webp' };
@@ -10,6 +10,7 @@ export default (c) => {
   const formats = c.donnees.formats.filter((f) => f.image);
   const projets = c.donnees.projets;
   const nomProjet = (cle) => projets.find((p) => p.cle === cle)?.nom || cle;
+  const ICONES = { 'ateliers-ludiques': 'letchi', 'ateliers-culinaires': 'ananas', 'village-sante': 'feuille', degustations: 'papaye' };
   return html`
 <section class="ouv ouv-nos-actions ecran" id="debut">
   <div class="ouv-texte">
@@ -53,13 +54,13 @@ export default (c) => {
       <p data-anime>${c.t('actions.formats.texte')}</p>
     </div>
     <ul class="formats-grille">
-      ${formats.map((f) => html`<li class="format-carte" id="${f.cle}">
-        ${c.media({ nom: f.image, alt: f.alt, classe: 'format-photo', sizes: '(max-width: 760px) 92vw, 22vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+      ${formats.map((f, i) => html`<li class="format-carte format-carte--${i + 1}" id="${f.cle}">
+        <span class="format-icone" data-visuel aria-hidden="true">${fruit(ICONES[f.cle] || 'feuille')}</span>
         <h3 data-anime="lignes">${f.nom}</h3><p>${f.texte}</p>
         ${c.lien('contact', { ancre: 'demande', params: 'format=' + f.cle, classe: 'lien-fleche', texte: c.t('commun.demander') })}
       </li>`)}
-      <li class="format-carte" id="depistage">
-        ${c.media({ nom: 'grok/format-depistage', alt: c.s('actions.depistage.alt'), classe: 'format-photo', sizes: '(max-width: 760px) 92vw, 22vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+      <li class="format-carte format-carte--5" id="depistage">
+        ${c.media({ nom: 'grok/format-depistage', alt: c.s('actions.depistage.alt'), classe: 'format-photo format-photo--depistage', sizes: '(max-width: 760px) 40vw, 14vw' })}
         <h3 data-anime="lignes">${c.t('contact.demande.depistage')}</h3><p>${c.t('actions.depistage.texte')}</p>
         ${c.lien('contact', { ancre: 'demande', params: 'format=depistage', classe: 'lien-fleche', texte: c.t('commun.demander') })}
       </li>

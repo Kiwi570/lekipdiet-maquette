@@ -2,18 +2,50 @@
   "nom": "Lékip Diet",
   "adresse": "https://lekipdiet-maquette.vercel.app",
   "siteActuel": "www.lekipdiet.re",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "ki-sa-nou-le", "nos-actions", "nos-projets", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "demande" },
-  "couleurs": { "fond": "#FBF6EA", "texte": "#13393A", "voile": "#1F6E6F", "ouverture": "#FBF6EA", "menu": "#FBF6EA", "theme": "#FBF6EA" },
-  "formeVoile": "iris",
-  "contact": { "telephone": "0692 62 62 23", "telephoneLien": "+262692626223", "email": "lekipdiet@gmail.com", "adresse": "La Réunion" },
-  "reseaux": [
-    { "nom": "Instagram", "url": "https://www.instagram.com/lekipdiet/" },
-    { "nom": "Facebook", "url": "https://www.facebook.com/profile.php?id=61553753176569" }
+  "version": 2,
+  "langues": [
+    "fr"
   ],
-  "polices": ["/assets/fonts/baloo-2-latin-800-normal.woff2", "/assets/fonts/figtree-latin-400-normal.woff2"],
+  "navigation": [
+    "accueil",
+    "ki-sa-nou-le",
+    "nos-actions",
+    "nos-projets",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "demande"
+  },
+  "couleurs": {
+    "fond": "#FBF6EA",
+    "texte": "#13393A",
+    "voile": "#1F6E6F",
+    "ouverture": "#FBF6EA",
+    "menu": "#FBF6EA",
+    "theme": "#FBF6EA"
+  },
+  "formeVoile": "iris",
+  "contact": {
+    "telephone": "0692 62 62 23",
+    "telephoneLien": "+262692626223",
+    "email": "lekipdiet@gmail.com",
+    "adresse": "La Réunion"
+  },
+  "reseaux": [
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/lekipdiet/"
+    },
+    {
+      "nom": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61553753176569"
+    }
+  ],
+  "polices": [
+    "/assets/fonts/baloo-2-latin-800-normal.woff2",
+    "/assets/fonts/figtree-latin-400-normal.woff2"
+  ],
   "imagePartage": "accueil-atelier-1280.webp",
   "curseur": false
 }

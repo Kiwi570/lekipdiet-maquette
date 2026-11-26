@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF6EA">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -125,10 +125,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <span class="contact-fruit contact-fruit--2" aria-hidden="true"><svg class="fruit-svg " viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 88 C 18 66, 8 46, 14 30 C 20 14, 42 12, 50 28 C 58 12, 80 14, 86 30 C 92 46, 82 66, 50 88 Z" fill="#D02860"/></svg></span>
   </div>
 </section>
-<section class="demande conteneur" id="demande">
+<section class="demande conteneur" id="demande" data-masque-barre>
   <div class="demande-tete">
     <h2 class="titre-section" data-anime="lignes">Votre demande, en trois étapes</h2>
-    <p class="etapes-annonce" data-anime>1. Pour qui · 2. Quoi · 3. Vos coordonnées</p>
+    <ol class="etapes-annonce" data-etapes-annonce data-anime>
+      <li data-pour-etape="1" aria-current="step"><span class="etape-num" aria-hidden="true">1</span> Pour qui ?</li>
+      <li data-pour-etape="2"><span class="etape-num" aria-hidden="true">2</span> Quelle animation ?</li>
+      <li data-pour-etape="3"><span class="etape-num" aria-hidden="true">3</span> Vos coordonnées</li>
+    </ol>
   </div>
   <div class="demande-grille">
     <form class="formulaire" data-formulaire data-etapes action="#" novalidate>

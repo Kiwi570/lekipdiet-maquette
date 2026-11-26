@@ -98,6 +98,62 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Pages intérieures construites en même temps que l'accueil, pendant l'attente des images Grok (visuels provisoires)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "ki-sa-nou-le",
+        "nos-actions",
+        "nos-projets",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "audit complet de l'expérience (demande de l'utilisateur)",
+          "budget": 25,
+          "debut": "2026-11-26T13:30:00+01:00",
+          "fin": "2026-11-26T13:38:00+01:00"
+        },
+        {
+          "etape": "corrections et téléphone",
+          "budget": 20,
+          "debut": "2026-11-26T13:41:00+01:00",
+          "fin": "2026-11-26T13:53:00+01:00"
+        },
+        {
+          "etape": "audit standard",
+          "budget": 20,
+          "debut": "2026-11-26T13:53:00+01:00",
+          "fin": "2026-11-26T14:03:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-11-26T14:03:00+01:00",
+          "fin": "2026-11-26T14:06:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix des améliorations",
+          "debut": "2026-11-26T13:38:00+01:00",
+          "fin": "2026-11-26T13:41:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard",
+        "echecsPremierPassage": 0,
+        "relances": 0,
+        "corrections": []
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Choix de l'utilisateur après l'audit : corrections et téléphone seulement (pas de jeux, pas de réorganisation, pas de nouvelles images)."
     }
   ]
 }

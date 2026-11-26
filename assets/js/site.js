@@ -2,7 +2,7 @@
    les mesures et les effets génériques (lignes, mots, cascade, rideau, parallaxe, zoom, magnétique, incline).
    Effets du plan (data-effet) : blocs (intro), fruits, pour-qui, graines, rangee, velo, livret, coucou,
    mosaique, blocs-image, facon, themes, ile, etapes, fruits-contact. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -129,10 +129,10 @@ function rangee() {
   const mm = gsap.matchMedia();
   mm.add('(min-width: 761px)', () => {
     const fenetre = piste.parentElement;
-    gsap.fromTo(piste, { x: () => Math.min(0, innerWidth * 0.06) }, {
+    gsap.fromTo(piste, { x: 0 }, {
       x: () => -Math.max(0, piste.scrollWidth - fenetre.clientWidth),
       ease: 'none',
-      scrollTrigger: { trigger: piste.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.4, invalidateOnRefresh: true },
+      scrollTrigger: { trigger: piste, start: 'top 75%', end: 'bottom 15%', scrub: 0.4, invalidateOnRefresh: true },
     });
   });
 }
@@ -219,6 +219,22 @@ function ile() {
   });
 }
 
+/* ---------- Mois du Kèr : le cœur bat, le pouls défile ---------- */
+function battement() {
+  $$('[data-effet="battement"]').forEach((el) => {
+    const coeur = $('.coeur-bat', el), pouls = $('.coeur-pouls', el);
+    gsap.set(coeur, { svgOrigin: '100 90' });
+    const L = pouls.getTotalLength();
+    gsap.set(pouls, { strokeDasharray: `${L * 0.45} ${L}` });
+    boucle(el, (dt, t) => {
+      const c = t % 1.1;
+      const s = 1 + (c < 0.12 ? c / 0.12 : c < 0.3 ? 1 - (c - 0.12) / 0.18 : 0) * 0.08 + (c > 0.3 && c < 0.42 ? (1 - Math.abs(c - 0.36) / 0.06) * 0.05 : 0);
+      gsap.set(coeur, { scale: s });
+      gsap.set(pouls, { strokeDashoffset: -((t * 160) % (L * 1.45)) });
+    });
+  });
+}
+
 /* ---------- Badge des ambassadeurs : tourne un peu au défilement ---------- */
 function badgeTourne() {
   $$('[data-effet="badge"] svg').forEach((el) => {
@@ -252,9 +268,14 @@ function demande() {
   const montrer = (i, focus) => {
     courante = i;
     etapesF.forEach((e, j) => e.classList.toggle('etape-active', j === i));
+    $$('[data-etapes-annonce] li').forEach((li, j) => { if (j === i) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current'); li.classList.toggle('etape-faite', j < i); });
     const e = etapesF[i];
     gsap.fromTo(e, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out', clearProps: 'transform,opacity' });
-    if (focus) { const l = $('legend', e); l.tabIndex = -1; l.focus({ preventScroll: true }); const r = f.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.scrollY + r.top - 100, behavior: 'smooth' }); }
+    if (focus) {
+      const l = $('legend', e); l.tabIndex = -1; l.focus({ preventScroll: true });
+      const r = e.getBoundingClientRect(), haut = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--entete-h')) || 70) + 16;
+      if (r.top < haut || r.top > innerHeight * 0.4) window.scrollTo({ top: window.scrollY + r.top - haut, behavior: 'smooth' });
+    }
   };
   $$('[data-suivant]', f).forEach((b) => b.addEventListener('click', () => montrer(Math.min(courante + 1, etapesF.length - 1), true)));
   $$('[data-precedent]', f).forEach((b) => b.addEventListener('click', () => montrer(Math.max(courante - 1, 0), true)));
@@ -285,7 +306,7 @@ function demande() {
 demarrer({
   preparer() {
     if (!gsap) return;
-    [fruits, pourQui, graines, rangee, velos, livret, coucou, mosaique, blocsImage, facon, themes, ile, etapes, fruitsContact, demande, badgeTourne]
+    [fruits, pourQui, graines, rangee, velos, livret, coucou, mosaique, blocsImage, facon, themes, ile, etapes, fruitsContact, demande, badgeTourne, battement]
       .forEach((f) => { try { f(); } catch (err) { console.error('[site]', f.name, err); } });
   },
   /* Intro complète (moins de 3 s) : les lettres du logo s'emboîtent, puis le logo glisse jusqu'à l'objet

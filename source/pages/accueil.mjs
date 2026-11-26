@@ -1,7 +1,7 @@
 /* Accueil : « Salut zot toute ! ». Plan : ouverture, ruban, Pour qui ?, Planter des graines, équipe, formats,
    projets, livret, appel final. Chaque section a un effet au défilement (contrôlé par l'audit). */
 import { html } from '../../outils/gabarit.mjs';
-import { fruit, velo, pousse, ile, badge } from '../gabarits/dessins.mjs';
+import { fruit, velo, pousse, ile, badge, coeurKer } from '../gabarits/dessins.mjs';
 import { appel, ligne } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'accueil-atelier-1280.webp' };
@@ -115,6 +115,7 @@ export default (c) => {
           </li>`)}
     </ul>
   </div>
+  <p class="glisser conteneur" aria-hidden="true">${c.t('commun.glisser')}</p>
 </section>
 
 <section class="projets conteneur" id="projets">
@@ -131,7 +132,7 @@ export default (c) => {
           ${c.lien('nos-projets', { ancre: p.cle, classe: 'lien-fleche', texte: c.t('commun.voirProjet') })}</div>
         </li>`
       : html`<li class="projet">
-          ${p.cle === 'ambassadeurs-sante' ? html`<div class="projet-photo projet-badge" data-visuel data-effet="badge">${badge()}</div>` : c.media({ nom: p.image, alt: p.alt, classe: 'projet-photo', sizes: '(max-width: 760px) 92vw, 22vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
+          ${p.cle === 'ambassadeurs-sante' ? html`<div class="projet-photo projet-badge" data-visuel data-effet="badge">${badge()}</div>` : p.cle === 'mois-du-ker' ? html`<div class="projet-photo projet-coeur" data-visuel data-effet="battement">${coeurKer()}</div>` : c.media({ nom: p.image, alt: p.alt, classe: 'projet-photo', sizes: '(max-width: 760px) 92vw, 22vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
           <p class="projet-quand">${p.statut ? html`<span class="etiquette">${p.statut}</span> ` : ''}${p.quand}</p>
           <h3>${p.nom}</h3><p>${p.court}</p>
           ${c.lien('nos-projets', { ancre: p.cle, classe: 'lien-fleche', texte: c.t('commun.voirProjet') })}

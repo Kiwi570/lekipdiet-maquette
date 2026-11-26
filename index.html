@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBF6EA">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -368,6 +368,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </li>
     </ul>
   </div>
+  <p class="glisser conteneur" aria-hidden="true">Faites glisser →</p>
 </section>
 <section class="projets conteneur" id="projets">
   <div class="projets-tete">
@@ -416,11 +417,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <h3>Les Ambassadeurs Santé</h3><p>Des élèves formés deviennent ambassadeurs et animent des ateliers pour leurs camarades.</p>
           <a href="/nos-projets#ambassadeurs-sante" class="lien-fleche" data-libelle="Nos projets">Voir le projet</a>
         </li><li class="projet">
-          <figure class="media projet-photo" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/livret-couverture-800.webp" srcset="/assets/images/livret-couverture-480.webp 480w, /assets/images/livret-couverture-800.webp 800w" sizes="(max-width: 760px) 92vw, 22vw" alt="Couverture du livret Mange pou ton kèr" width="800" height="1120" loading="lazy" decoding="async">
-  </picture>
-</figure>
+          <div class="projet-photo projet-coeur" data-visuel data-effet="battement"><svg class="coeur-svg" viewBox="0 0 200 170" aria-hidden="true" focusable="false">
+  <g class="coeur-bat"><path d="M100 156 C 40 118, 14 82, 22 52 C 30 22, 74 14, 100 46 C 126 14, 170 22, 178 52 C 186 82, 160 118, 100 156 Z" fill="#D02860"/>
+  <path d="M60 46 C 66 34, 78 30, 88 34" stroke="#F2A3BC" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path class="coeur-pouls" d="M6 92 H 58 L 70 70 L 84 118 L 98 54 L 112 104 L 122 92 H 194" stroke="#FBF6EA" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg></div>
           <p class="projet-quand"><span class="etiquette">Terminé</span> Septembre 2025</p>
           <h3>Le Mois du Kèr</h3><p>Ateliers culinaires chaque samedi à l&#39;OMS de Saint-Denis, et des activités sur le cœur pour les 6-11 ans.</p>
           <a href="/nos-projets#mois-du-ker" class="lien-fleche" data-libelle="Nos projets">Voir le projet</a>

@@ -28,10 +28,14 @@ export default (c) => {
   </div>
 </section>
 
-<section class="demande conteneur" id="demande">
+<section class="demande conteneur" id="demande" data-masque-barre>
   <div class="demande-tete">
     <h2 class="titre-section" data-anime="lignes">${D('titre')}</h2>
-    <p class="etapes-annonce" data-anime>${D('etapes')}</p>
+    <ol class="etapes-annonce" data-etapes-annonce data-anime>
+      <li data-pour-etape="1" aria-current="step"><span class="etape-num" aria-hidden="true">1</span> ${D('etape1')}</li>
+      <li data-pour-etape="2"><span class="etape-num" aria-hidden="true">2</span> ${D('etape2')}</li>
+      <li data-pour-etape="3"><span class="etape-num" aria-hidden="true">3</span> ${D('etape3')}</li>
+    </ol>
   </div>
   <div class="demande-grille">
     <form class="formulaire" data-formulaire data-etapes action="#" novalidate>

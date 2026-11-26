@@ -1,5 +1,22 @@
 # Lékip Diet : maquette
 
+## v2 · 26 novembre 2026
+
+Corrections issues de l'audit complet, surtout sur téléphone.
+
+**Plus d'image en double sur une même page**
+- Accueil : la carte du Mois du Kèr montre maintenant un cœur qui bat, traversé d'une ligne de pouls (la couverture du livret ne reste que dans la section du livret).
+- Nos actions : la grille « Six façons d'animer » remplace ses photos (déjà dans la mosaïque d'ouverture) par des pictogrammes de fruits sur blocs de couleur, façon logo ; le dépistage garde une petite photo.
+
+**Rangée des formats (accueil)** : elle démarre alignée sur la page au lieu d'une carte coupée à gauche, et glisse pendant que la section traverse l'écran. Sur téléphone, une indication « Faites glisser → » apparaît dessous.
+
+**Téléphone**
+- Pour qui ? : les cinq onglets passent sur deux lignes, tous visibles.
+- Demande d'animation : indicateur d'étapes vivant (étape en cours, étapes faites), choix sur deux colonnes, récapitulatif compact en haut du formulaire, retour en haut de l'étape suivante, barre du bas masquée pendant la demande.
+- Nos actions : chaque public en vignette à côté de son titre (page bien plus courte), mention « Illustration générée » sous les vignettes.
+- Accueil plus court : pousses, livret et photos des projets resserrés.
+- Pied de page compact sur deux colonnes.
+
 ## v1 · 26 novembre 2026
 
 Première version : la base du site.

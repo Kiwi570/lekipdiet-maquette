@@ -1,16 +1,13 @@
 {
- "id": "20261126-112237-standard-partiel",
- "date": "2026-11-26T11:24:53.132Z",
+ "id": "20261126-124340-standard",
+ "date": "2026-11-26T13:02:27.933Z",
  "niveau": "standard",
  "pages": "toutes",
- "etapes": [
-  "fichiers",
-  "films"
- ],
- "version": "1",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 5,
- "nonLances": 0,
+ "aRegarder": 15,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

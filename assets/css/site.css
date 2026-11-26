@@ -562,3 +562,68 @@ html:not(.js) .ouv-projets { min-height: calc(100svh - 120px); }
   .coordonnee--email { font-size: clamp(1.2rem, .9rem + 1.2vw, 1.8rem); }
   .coordonnees { margin: 4px 0 12px; gap: 4px; }
 }
+
+/* v2 : corrections de l'audit et téléphone. */
+.projet-coeur { display: grid; place-items: center; background: #F8E1E8; }
+.coeur-svg { width: 62%; height: auto; overflow: visible; }
+.glisser { display: none; margin-top: 10px; font-weight: 700; font-size: .95rem; color: var(--creme); }
+.format-icone { display: grid; place-items: center; width: 86px; height: 86px; border-radius: 16px 34px 16px 34px; margin: 4px 6px 4px; }
+.format-icone svg { width: 62px; height: 62px; }
+.format-carte--1 .format-icone { background: var(--citron); }
+.format-carte--2 .format-icone { background: var(--curcuma); }
+.format-carte--3 .format-icone { background: var(--turquoise); }
+.format-carte--4 .format-icone { background: #F2C9D5; }
+.format-carte { padding: 18px; }
+.format-photo--depistage { width: 120px; aspect-ratio: 1; border-radius: 16px 34px 16px 34px; margin: 4px 6px; }
+.formats-grille { align-items: stretch; }
+.etapes-annonce { list-style: none; padding: 0; margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--texte-doux); font-weight: 600; }
+.etapes-annonce li { display: inline-flex; align-items: center; gap: 8px; }
+.etapes-annonce .etape-num { width: 32px; height: 32px; font-size: 1rem; background: color-mix(in srgb, var(--texte) 10%, var(--fond)); }
+.etapes-annonce li[aria-current] { color: var(--encre); }
+.etapes-annonce li[aria-current] .etape-num { background: var(--citron); }
+.etapes-annonce li.etape-faite .etape-num { background: var(--lagon); color: var(--creme); }
+@media (max-width: 760px) {
+  .glisser { display: block; }
+  .onglets { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding: 0; gap: 8px; }
+  .onglet { min-height: 44px; padding: 0 16px; font-size: .95rem; }
+  .choix-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .choix-carte span { min-height: 48px; padding: 8px 10px; font-size: .95rem; }
+  .demande-grille { display: flex; flex-direction: column; }
+  .recap { order: -1; padding: 14px 16px; }
+  .recap-titre { font-size: 1.1rem; margin-bottom: .2em; }
+  .recap dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; margin: 0; }
+  .recap dt { font-size: .85rem; }
+  .recap dd { font-size: .95rem; overflow-wrap: anywhere; }
+  .recap-tel { display: none; }
+  .etapes-annonce { gap: 6px 12px; font-size: .9rem; }
+  .etapes-annonce .etape-num { width: 28px; height: 28px; }
+  /* Pied de page compact. */
+  .pied { padding: 36px 0 24px; }
+  .pied-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 16px; }
+  .pied-marque { grid-column: 1 / -1; }
+  .pied-marque img { width: 140px; }
+  .pied a, .pied button.lien { min-height: 44px; }
+  .pied nav ul { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .pied-bas { margin-top: 16px; gap: 6px; }
+  .pied-bas p { margin: 0; }
+  /* Accueil plus court. */
+  .pousse-svg { max-width: 84px; }
+  .graine-nom { min-height: 0; font-size: .95rem; }
+  .livret-incline { width: min(52%, 220px); }
+  .livret { padding-block: 40px; }
+  .projets-grille .projet-photo { aspect-ratio: 16 / 9; }
+  /* Nos actions plus court : vignette à côté du titre. */
+  .public, .public--d { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; }
+  .public .public-photo, .public--d .public-photo { order: 0; aspect-ratio: 1; width: 96px; border-radius: 18px; }
+  .public-titre { font-size: 1.8rem; }
+  .publics-liste { gap: 34px; }
+  .format-photo--depistage { width: 96px; }
+}
+
+/* Vignettes sur téléphone : la mention « Illustration générée » passe sous l'image, lisible. */
+@media (max-width: 760px) {
+  .public-photo, .format-photo--depistage { aspect-ratio: auto !important; overflow: visible; background: none; border-radius: 0; }
+  .public-photo picture, .format-photo--depistage picture { aspect-ratio: 1; border-radius: 18px; overflow: hidden; }
+  .public-photo .mention-ia, .format-photo--depistage .mention-ia { position: static; display: block; background: none; color: var(--texte-doux); padding: 4px 0 0; font-size: 12px; line-height: 1.2; border-radius: 0; }
+  .formats-detail .format-photo--depistage .mention-ia { color: var(--creme); }
+}

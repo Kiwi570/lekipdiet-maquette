@@ -1,0 +1,320 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Demander une animation",
+    "appeler": "Appeler",
+    "sommaire": "Plan du site",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : les demandes, l'inscription à la lettre et la commande du livret sont simulées.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Salut zot toute !",
+    "logo": "Lékip Diet, accueil",
+    "legal": "Mentions légales et politique de confidentialité : à compléter",
+    "reseaux": "Nous suivre",
+    "nouvelOnglet": "(nouvel onglet)",
+    "contact": "Contact",
+    "marmay": "Opérateur Nord de Nutrition Marmay, avec l'ARS La Réunion",
+    "pied": "Association de promotion et de prévention santé à La Réunion.",
+    "demander": "Demander une animation",
+    "pezIci": "Ki sa nou lé ? Pez ici",
+    "voirProjet": "Voir le projet",
+    "touteLequipe": "Toute l'équipe",
+    "actionBarre": "Faire une demande"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Lékip Diet : prévention santé et animations diététiques à La Réunion",
+      "description": "Association réunionnaise de promotion et de prévention santé : ateliers ludiques et culinaires, village santé, dégustations, vélo à smoothie et dépistage, pour tous les publics.",
+      "nav": "Accueil",
+      "partageAlt": "Lékip Diet : atelier cuisine vu de dessus, nappe à ananas",
+      "accroche": "Salut zot toute !"
+    },
+    "ki-sa-nou-le": {
+      "titre": "Ki sa nou lé ? L'équipe de Lékip Diet",
+      "description": "Diététiciens-nutritionnistes, infirmiers et enseignants en activité physique adaptée : qui est Lékip Diet, sa façon de faire de la prévention et ses partenaires.",
+      "nav": "Ki sa nou lé",
+      "partageAlt": "Ki sa nou lé ? Deux mains tiennent une jeune pousse",
+      "accroche": "Qui sommes-nous ?"
+    },
+    "nos-actions": {
+      "titre": "Nos actions : ateliers, village santé, vélo à smoothie et dépistage",
+      "description": "Les animations de Lékip Diet pour les enfants, le grand public, les seniors, les salariés et les collectivités : ateliers ludiques et culinaires, dégustations, village santé, vélo à smoothie.",
+      "nav": "Nos actions",
+      "partageAlt": "Les animations de Lékip Diet",
+      "accroche": "Des animations qui donnent envie"
+    },
+    "nos-projets": {
+      "titre": "Nos projets : Nutrition Marmay, Kultiv nout santé, Artrouv lo gou, Ambassadeurs Santé",
+      "description": "Les projets de terrain de Lékip Diet avec l'ARS, la ville de Saint-Denis, la CGSS et le CHU.",
+      "nav": "Nos projets",
+      "partageAlt": "Les projets de Lékip Diet",
+      "accroche": "Sur le terrain"
+    },
+    "contact": {
+      "titre": "Contact : demander une animation à Lékip Diet",
+      "description": "Demandez une animation, un devis ou un accompagnement à Lékip Diet : 0692 62 62 23, lekipdiet@gmail.com.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Lékip Diet",
+      "accroche": "Parlons de votre animation"
+    },
+    "404": {
+      "titre": "Page introuvable : Lékip Diet",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Promotion et prévention santé à La Réunion",
+      "titre1": "Salut zot",
+      "titre2": "toute !",
+      "texte": "Notre leitmotiv : que l'éducation à la santé soit accessible à tous les Réunionnais. Ateliers, animations diététiques et dépistage, avec une équipe de professionnels de santé.",
+      "info": "Opérateur Nord de Nutrition Marmay, avec l'ARS La Réunion",
+      "alt": "Atelier cuisine vu de dessus : des mains d'enfants râpent une courgette et mélangent une pâte au chocolat sur une nappe à ananas"
+    },
+    "ruban": "Ateliers ludiques · Ateliers culinaires · Village santé · Dégustations · Vélo à smoothie · Dépistage ·",
+    "pourqui": {
+      "titre": "Pour qui ?",
+      "texte": "Des tout-petits aux salariés, chaque animation part de son public. Choisissez le vôtre.",
+      "onglets": "Publics",
+      "themes": "Thèmes",
+      "projets": "Déjà fait :",
+      "demander": "Demander une animation {pour}",
+      "aucun": "Une animation sur mesure, construite avec vous."
+    },
+    "graines": {
+      "titre": "Planter des graines",
+      "texte": "La prévention n'est pas une réaction à la maladie : ce sont de petits gestes au quotidien, pour le corps, le cœur et l'esprit.",
+      "citation": "Parce que prévenir, c'est aimer.",
+      "facon": "Une démarche partagée, joyeuse, populaire et bienveillante, respectueuse des cultures et fondée sur les forces de chacun."
+    },
+    "equipe": {
+      "titre": "Une équipe de professionnels de santé",
+      "texte": "Lékip Diet réunit plusieurs métiers de la santé autour d'une même envie : rendre la prévention simple, concrète et joyeuse.",
+      "tabac": "Une partie de l'équipe est formée au sevrage tabagique et ambassadrice du Mois sans tabac."
+    },
+    "formats": {
+      "titre": "Nos formats",
+      "texte": "Théorie ludique, cuisine, dégustation ou grand village : on choisit le format qui donne envie à votre public.",
+      "region": "Les formats d'animation",
+      "tous": "Tous nos formats"
+    },
+    "velo": {
+      "titre": "Le vélo à smoothie",
+      "texte": "Plus vous pédalez, plus le blender tourne. Faites défiler pour essayer."
+    },
+    "projets": {
+      "titre": "Nos projets",
+      "texte": "Des projets de terrain, avec l'ARS, la ville de Saint-Denis, la CGSS et le CHU.",
+      "tous": "Tous nos projets"
+    },
+    "livret": {
+      "surtitre": "Le livret du Mois du Kèr",
+      "titre": "Mange pou ton kèr",
+      "sous": "15 recettes pour cuisiner avec moins de sel",
+      "ebook": "Version numérique",
+      "papier": "Version papier, envoyée par la poste",
+      "commander": "Commander le livret",
+      "simule": "Commande simulée dans cette maquette.",
+      "titreA": "Mange pou ton",
+      "titreB": "kèr"
+    },
+    "appel": {
+      "titre": "On monte une animation ensemble ?",
+      "texte": "Une école, une commune, une entreprise, une structure pour seniors : dites-nous qui, où et quand.",
+      "ou": "Ou appelez-nous"
+    }
+  },
+  "lettre": {
+    "titre": "La lettre de Lékip Diet",
+    "texte": "Actualités et recettes, de temps en temps.",
+    "champ": "Votre adresse e-mail",
+    "bouton": "S'abonner",
+    "envoye": "Inscription simulée : rien n'a été envoyé. Sur le site final, l'adresse rejoindra la lettre de Lékip Diet.",
+    "donnees": "Votre adresse sert seulement à envoyer la lettre. Politique de confidentialité : à compléter."
+  },
+  "metiers": {
+    "dieteticiens": {
+      "nom": "Diététiciens-nutritionnistes",
+      "texte": "L'alimentation au quotidien, les produits d'ici, le plaisir de manger."
+    },
+    "infirmiers": {
+      "nom": "Infirmiers",
+      "texte": "La prévention et le dépistage."
+    },
+    "apa": {
+      "nom": "Enseignants en APA",
+      "texte": "L'activité physique adaptée : bouger, à chacun son rythme."
+    }
+  },
+  "graines": {
+    "alimentation": "Alimentation",
+    "mouvement": "Mouvement",
+    "lien": "Lien social",
+    "respect": "Respect de soi et des autres"
+  },
+  "ki": {
+    "ouverture": {
+      "surtitre": "« Qui sommes-nous ? », en créole",
+      "texte": "Lékip Diet est une association réunionnaise de promotion et de prévention santé. Animations diététiques, ateliers et dépistage : nous allons là où sont les gens, avec une équipe de professionnels de santé.",
+      "info": "Diététiciens-nutritionnistes, infirmiers, enseignants en APA",
+      "alt": "Deux mains tiennent une poignée de terre d'où sort une jeune pousse",
+      "titre1": "Ki sa",
+      "titre2": "nou lé ?"
+    },
+    "manifeste": {
+      "titre": "Parce que prévenir, c'est aimer.",
+      "texte": "Notre leitmotiv : que l'éducation à la santé soit accessible à tous les Réunionnais. Des petits gestes au quotidien, à hauteur de chacun, pour prendre soin de soi et des autres."
+    },
+    "graines": {
+      "titre": "Quatre graines à planter",
+      "texte": "Nos animations touchent à ces quatre graines, qui poussent mieux ensemble."
+    },
+    "equipe": {
+      "titre": "Une équipe, plusieurs métiers",
+      "texte": "Chaque animation réunit les compétences dont elle a besoin. Une partie de l'équipe est formée au sevrage tabagique et ambassadrice du Mois sans tabac.",
+      "alt": "Trois membres de Lékip Diet en t-shirt citron derrière le stand rose Artrouv lo gou"
+    },
+    "facon": {
+      "titre": "Notre façon de faire"
+    },
+    "partenaires": {
+      "titre": "Avec nos partenaires",
+      "texte": "Ils financent ou portent les projets que nous menons sur le terrain."
+    }
+  },
+  "actions": {
+    "ouverture": {
+      "titre1": "Des animations",
+      "titre2": "qui donnent envie",
+      "texte": "Ateliers ludiques ou culinaires, dégustations, village santé, vélo à smoothie et dépistage : pour les enfants, le grand public, les seniors, les salariés et les collectivités.",
+      "info": "5 publics, 6 façons d'animer"
+    },
+    "publics": {
+      "titre": "Pour chaque public",
+      "texte": "Le public d'abord : on construit l'animation autour de lui."
+    },
+    "formats": {
+      "titre": "Six façons d'animer",
+      "texte": "Ils se combinent selon votre public et votre événement."
+    },
+    "velo": {
+      "titre": "Le vélo à smoothie",
+      "texte": "On pédale, le blender tourne, et pendant que le smoothie se prépare, on parle fruits, sucre et énergie : de l'éducation nutritionnelle qui se boit.",
+      "consigne": "Faites défiler : la roue tourne à la vitesse de votre défilement."
+    },
+    "depistage": {
+      "titre": "Et le dépistage",
+      "texte": "Le dépistage fait partie des actions de Lékip Diet, avec les infirmiers de l'équipe. Dites-nous ce que vous envisagez dans votre demande : nous vous dirons ce qui est possible.",
+      "alt": "Une table de dépistage : tensiomètre, gants et verre d'eau sous une tente"
+    },
+    "themes": {
+      "titre": "Les thèmes abordés",
+      "texte": "Tirés de nos projets et de nos ateliers."
+    }
+  },
+  "projets": {
+    "ouverture": {
+      "titre": "Nos projets",
+      "texte": "Des écoles de Saint-Denis aux collèges de l'île : des projets de terrain, menés avec l'ARS, la ville, la CGSS et le CHU.",
+      "info": "En cours : Nutrition Marmay, 2025-2028",
+      "alt": "Un potager d'école avec ses bacs de légumes, une treille et les montagnes au loin",
+      "sommaire": "Les projets",
+      "proposer": "Proposer un projet"
+    },
+    "marmay": {
+      "texte": "Nutrition Marmay est un dispositif régional de prévention nutritionnelle porté par l'ARS La Réunion avec Promotion Santé Réunion, déployé de 2025 à 2028. Il commence par les écoles maternelles et élémentaires, les collèges et les lycées.",
+      "role": "Quatre opérateurs le déploient sur l'île. Lékip Diet est celui du Nord : nous aidons les écoles, les communes et les associations à définir et à mener leur projet de prévention.",
+      "carte": "Carte schématique de La Réunion : le Nord, zone de Lékip Diet pour Nutrition Marmay",
+      "nord": "Nord",
+      "source": "Source : communiqué de l'ARS La Réunion du 2 avril 2026.",
+      "plateforme": "La plateforme Nutrition Marmay",
+      "demander": "Demander un accompagnement"
+    },
+    "kns": {
+      "texte": "Kultiv nout santé est né à la Direction de la Santé de la ville de Saint-Denis. Plus qu'un programme d'éducation à la santé, une philosophie : le bien-être de chacun, par des actions de terrain. Lékip Diet en partage les valeurs et soutient l'initiative : un programme d'éducation nutritionnelle pour les enfants de toutes les écoles de la ville.",
+      "pnns": "Saint-Denis est une ville active du PNNS, le Programme national nutrition santé (charte créée en 2004).",
+      "alt2": "Stand Dégustation de Kultiv nout santé : apprendre à composer un petit-déjeuner"
+    },
+    "artrouv": {
+      "texte": "Monté pour le Mois sans tabac, Artrouv lo gou explore le lien entre l'alimentation et le tabac. Objectif : accompagner les fumeurs sans jugement, sans culpabilisation, avec bienveillance.",
+      "merci": "Projet financé par la CGSS. Merci à l'association des tabacologues de La Réunion.",
+      "alt1": "Trois membres de Lékip Diet derrière le stand Artrouv lo gou",
+      "alt2": "Le stand Artrouv lo gou installé dans une galerie commerciale"
+    },
+    "ambassadeurs": {
+      "texte": "Le projet santé au collège sensibilise à une alimentation équilibrée et durable. Des élèves motivés et curieux sont formés pour devenir ambassadeurs : ils relaient les messages de prévention auprès de leurs camarades.",
+      "financement": "Projet financé par la CGSS.",
+      "candidater": "Candidater pour un collège",
+      "documents": "Les documents du projet"
+    },
+    "ker": {
+      "texte": "En septembre 2025, avec le CHU, Lékip Diet a animé des ateliers culinaires tous les samedis à l'OMS de Saint-Denis. Pour les enfants de 6 à 11 ans et les enseignants de cycles 2 et 3, des activités ludiques sur le cœur, avec un document gratuit.",
+      "passe": "Terminé",
+      "alt": "Couverture du livret Mange pou ton kèr : 15 recettes pour cuisiner avec moins de sel"
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "titre": "Parlons de votre animation",
+      "texte": "Une école, une commune, une entreprise, un événement ? Écrivez-nous ou appelez-nous.",
+      "telephone": "Téléphone",
+      "email": "E-mail",
+      "alt": "Une table au soleil avec un panier de fruits, un carnet et un verre d'eau"
+    },
+    "demande": {
+      "titre": "Votre demande, en trois étapes",
+      "etapes": "1. Pour qui · 2. Quoi · 3. Vos coordonnées",
+      "etape1": "Pour qui ?",
+      "etape2": "Quelle animation ?",
+      "etape3": "Vos coordonnées",
+      "suivant": "Étape suivante",
+      "precedent": "Étape précédente",
+      "autre": "Autre demande",
+      "sujet": "Votre demande concerne",
+      "sujets": {
+        "animation": "Une animation",
+        "ambassadeurs": "Les Ambassadeurs Santé (collège)",
+        "marmay": "Un accompagnement Nutrition Marmay",
+        "livret": "Le livret Mange pou ton kèr",
+        "projet": "Un projet à construire ensemble"
+      },
+      "public": "Public",
+      "formats": "Formats qui vous intéressent",
+      "nsp": "Je ne sais pas encore",
+      "depistage": "Dépistage",
+      "commune": "Commune ou lieu",
+      "periode": "Période souhaitée",
+      "periodeAide": "Par exemple : un samedi de mars, la semaine du goût…",
+      "participants": "Nombre de participants (environ)",
+      "nom": "Nom et prénom",
+      "structure": "Structure (école, mairie, entreprise…)",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Votre message",
+      "donnees": "Vos informations servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "envoyer": "Envoyer la demande",
+      "envoye": "Demande simulée : rien n'a été envoyé. Sur le site final, elle partira vers Lékip Diet.",
+      "recap": "Récapitulatif",
+      "recapVide": "Rien de choisi pour l'instant.",
+      "recapPublic": "Public",
+      "recapFormats": "Formats",
+      "recapSujet": "Demande",
+      "livretVersion": "Version du livret",
+      "ebook": "Numérique, 5,90 €",
+      "papier": "Papier, 10 €"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page s'est perdue en route",
+    "texte": "Elle n'existe pas ou plus. L'avocat vous ramène à l'accueil.",
+    "retour": "Retour à l'accueil"
+  }
+}

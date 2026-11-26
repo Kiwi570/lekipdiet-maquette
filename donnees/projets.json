@@ -1,0 +1,12 @@
+[
+  { "cle": "nutrition-marmay", "nom": "Nutrition Marmay", "quand": "2025-2028", "statut": "En cours", "partenaires": "ARS La Réunion, Promotion Santé Réunion",
+    "court": "Lékip Diet est l'opérateur du Nord : elle accompagne écoles, communes et associations dans leurs projets de prévention nutritionnelle." },
+  { "cle": "kultiv-nout-sante", "nom": "Kultiv nout santé", "quand": "Saint-Denis", "statut": "", "partenaires": "Ville de Saint-Denis, Direction de la Santé", "image": "kns-presentation", "alt": "Présentation de Kultiv nout santé dans une cour d'école de Saint-Denis, devant les enfants",
+    "court": "Un programme d'éducation nutritionnelle pour les enfants de toutes les écoles de la ville." },
+  { "cle": "artrouv-lo-gou", "nom": "Artrouv lo gou", "quand": "Mois sans tabac", "statut": "", "partenaires": "CGSS Réunion, association des tabacologues de La Réunion", "image": "artrouv-jeunes", "alt": "Des jeunes autour du stand Artrouv lo gou, pendant le Mois sans tabac",
+    "court": "Retrouver le goût et l'odorat : accompagner les fumeurs sans jugement ni culpabilisation." },
+  { "cle": "ambassadeurs-sante", "nom": "Les Ambassadeurs Santé", "quand": "Au collège", "statut": "", "partenaires": "CGSS Réunion", "image": "ambassadeurs-affiche", "alt": "Affiche Deviens ambassadeur ou ambassadrice santé",
+    "court": "Des élèves formés deviennent ambassadeurs et animent des ateliers pour leurs camarades." },
+  { "cle": "mois-du-ker", "nom": "Le Mois du Kèr", "quand": "Septembre 2025", "statut": "Terminé", "partenaires": "CHU", "image": "livret-couverture", "alt": "Couverture du livret Mange pou ton kèr",
+    "court": "Ateliers culinaires chaque samedi à l'OMS de Saint-Denis, et des activités sur le cœur pour les 6-11 ans." }
+]

@@ -1,0 +1,3396 @@
+{
+  "dossier": "/Users/paul/Downloads/lekipdiet-recu",
+  "date": "2026-11-26T09:35:01.815Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 1080,
+      "hauteur": 434,
+      "ratio": "2.49",
+      "ratio_valeur": 2.488,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 38463,
+      "transparence": true,
+      "sujet": {
+        "x": 11.6,
+        "y": 37.5,
+        "l": 88.4,
+        "h": 62.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        59
+      ],
+      "cadrage_css": "56% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 24.3,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5a494cca452d0d2d",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 763,
+      "ratio": "2.62",
+      "ratio_valeur": 2.621,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 207250,
+      "transparence": true,
+      "sujet": {
+        "x": 7.2,
+        "y": 13,
+        "l": 92.6,
+        "h": 85.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        52
+      ],
+      "cadrage_css": "58% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 50.2,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "CGSS · REUNION · CAISSE · GENERALE · DE SECURITE · SOCIALE",
+        "blocs": 6,
+        "surface": 49.8,
+        "details": [
+          {
+            "texte": "CGSS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "REUNION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CAISSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GENERALE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE SECURITE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SOCIALE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "434e398dc14d29b7",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "salut-zot-toute.jpg",
+      "nom": "salut-zot-toute",
+      "drapeau": "autre",
+      "largeur": 1996,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 0.998,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 311019,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 17.6,
+        "l": 47.1,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 38.2,
+        "bruit": 0.28,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d2a596d2a5d2add6",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "most.png",
+      "nom": "most",
+      "drapeau": "autre",
+      "largeur": 1648,
+      "hauteur": 2000,
+      "ratio": "0.82",
+      "ratio_valeur": 0.824,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 766349,
+      "transparence": true,
+      "sujet": {
+        "x": 5.6,
+        "y": 14.5,
+        "l": 87.3,
+        "h": 81.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 29.2,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4939313511133121",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "sommes-nous.png",
+      "nom": "sommes-nous",
+      "drapeau": "autre",
+      "largeur": 1503,
+      "hauteur": 1872,
+      "ratio": "4:5",
+      "ratio_valeur": 0.803,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 175401,
+      "transparence": true,
+      "sujet": {
+        "x": 14.2,
+        "y": 0.3,
+        "l": 74.3,
+        "h": 88.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        39
+      ],
+      "cadrage_css": "51% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 28.1,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8eb6aa6d45450396",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "stands-dietetiques.png",
+      "nom": "stands-dietetiques",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 1433,
+      "ratio": "1:1",
+      "ratio_valeur": 0.987,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 211911,
+      "transparence": true,
+      "sujet": {
+        "x": 21.6,
+        "y": 5.8,
+        "l": 20.2,
+        "h": 26.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        32,
+        17
+      ],
+      "cadrage_css": "32% 17%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 30.5,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "333139b1b71d244c",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "most-2.jpg",
+      "nom": "most-2",
+      "drapeau": "autre",
+      "largeur": 1093,
+      "hauteur": 1374,
+      "ratio": "4:5",
+      "ratio_valeur": 0.795,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 1169977,
+      "transparence": false,
+      "sujet": {
+        "x": 42.5,
+        "y": 25.3,
+        "l": 39.6,
+        "h": 61.4,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        54,
+        41
+      ],
+      "cadrage_css": "54% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 37.8,
+        "bruit": 0.93,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "1093 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "dOrctr · ARTROUV LO GOU · le kit · *d'accompagne 1e · LEKII · 1 39 89 · MOIS · SANG · ARTROUV LO GOU · Pour chaque couleur, trouve le pot · qui a une odeur diff",
+        "blocs": 33,
+        "surface": 12.2,
+        "details": [
+          {
+            "texte": "dOrctr",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ARTROUV LO GOU",
+            "niveau": "marque"
+          },
+          {
+            "texte": "le kit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*d'accompagne 1e",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LEKII",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 39 89",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MOIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SANG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ARTROUV LO GOU",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour chaque couleur, trouve le pot",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "qui a une odeur différente.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "se sens les 3 pots de la méme",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "918993696963070e",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "stands-dietetiques-2.png",
+      "nom": "stands-dietetiques-2",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 1058,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 357335,
+      "transparence": true,
+      "sujet": {
+        "x": 14.7,
+        "y": 4.4,
+        "l": 72.1,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        23
+      ],
+      "cadrage_css": "49% 23%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 28.6,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "637156661d2d2e22",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "stands-dietetiques-3.png",
+      "nom": "stands-dietetiques-3",
+      "drapeau": "autre",
+      "largeur": 1231,
+      "hauteur": 1208,
+      "ratio": "1:1",
+      "ratio_valeur": 1.019,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 399741,
+      "transparence": true,
+      "sujet": {
+        "x": 4.3,
+        "y": 18.8,
+        "l": 93.7,
+        "h": 70.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        39
+      ],
+      "cadrage_css": "48% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 19.4,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1231 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Juice & Fruits · Fresh and natural",
+        "blocs": 2,
+        "surface": 2.8,
+        "details": [
+          {
+            "texte": "Juice & Fruits",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fresh and natural",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "162b495d49494f72",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact.webp",
+      "nom": "prise-contact",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6616,
+      "transparence": false,
+      "sujet": {
+        "x": 14.2,
+        "y": 4,
+        "l": 82,
+        "h": 68.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        53
+      ],
+      "cadrage_css": "52% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 30.3,
+        "bruit": 0.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LE BARACHOIS · Saint-Denis",
+        "blocs": 2,
+        "surface": 3.7,
+        "details": [
+          {
+            "texte": "LE BARACHOIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saint-Denis",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "000000000a1c7016",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-2.webp",
+      "nom": "prise-contact-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 686,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 26.5,
+        "l": 25,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "prise-contact-3.webp",
+      "nom": "prise-contact-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 19706,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 17.6,
+        "l": 47.1,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        38
+      ],
+      "cadrage_css": "56% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 39.3,
+        "bruit": 0.4,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LA PETITE ILE · BAS DE LA · RIVIERE · CENTRE · Rue du Généra · Jardin de l'État · LA SOURCE · LA PROVIDENCI · BELLEPIERRE",
+        "blocs": 9,
+        "surface": 10.2,
+        "details": [
+          {
+            "texte": "LA PETITE ILE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BAS DE LA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RIVIERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CENTRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du Généra",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jardin de l'État",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA SOURCE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA PROVIDENCI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BELLEPIERRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e595922760401db5",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "prise-contact-4.webp",
+      "nom": "prise-contact-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 33060,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 22.1,
+        "l": 69.1,
+        "h": 66.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        57
+      ],
+      "cadrage_css": "49% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 36.2,
+        "bruit": 0.34,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": ", de Gaulle · LE BUTOR · SAINTE-CLOTILI · CTRE · LA TRINITÉ · Parc de · la Trinité · ZAC FINETTE",
+        "blocs": 8,
+        "surface": 8.1,
+        "details": [
+          {
+            "texte": ", de Gaulle",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE BUTOR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINTE-CLOTILI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CTRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA TRINITÉ",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Parc de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "la Trinité",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ZAC FINETTE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "04c0610cc4392607",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "prise-contact-5.webp",
+      "nom": "prise-contact-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 2842,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 27.9,
+        "l": 25,
+        "h": 69.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        62
+      ],
+      "cadrage_css": "48% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 2.8,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "- dulittoral",
+        "blocs": 1,
+        "surface": 3,
+        "details": [
+          {
+            "texte": "- dulittoral",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "000000000000060f",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-6.webp",
+      "nom": "prise-contact-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6342,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 30.9,
+        "l": 60.3,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        57
+      ],
+      "cadrage_css": "44% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 27.6,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Nv Rte du Littoral · LA GRANDE · CHALOUPE",
+        "blocs": 3,
+        "surface": 11.3,
+        "details": [
+          {
+            "texte": "Nv Rte du Littoral",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA GRANDE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHALOUPE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0005130f2c713030",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-7.webp",
+      "nom": "prise-contact-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4982,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 54.4,
+        "l": 26.5,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        68
+      ],
+      "cadrage_css": "38% 68%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 3.4,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "GILLOT",
+        "blocs": 1,
+        "surface": 0.7,
+        "details": [
+          {
+            "texte": "GILLOT",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "00048080829090ce",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-8.webp",
+      "nom": "prise-contact-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 17772,
+      "transparence": false,
+      "sujet": {
+        "x": 61.8,
+        "y": 64.7,
+        "l": 26.5,
+        "h": 17.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        75,
+        74
+      ],
+      "cadrage_css": "75% 74%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 5.5,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "NV RIC · LA MONTAGI",
+        "blocs": 2,
+        "surface": 2.5,
+        "details": [
+          {
+            "texte": "NV RIC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA MONTAGI",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b084042444410000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-9.webp",
+      "nom": "prise-contact-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 3960,
+      "transparence": false,
+      "sujet": {
+        "x": 10.3,
+        "y": 60.3,
+        "l": 50,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        73
+      ],
+      "cadrage_css": "34% 73%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 3.7,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rte du Littoral",
+        "blocs": 1,
+        "surface": 4.5,
+        "details": [
+          {
+            "texte": "Rte du Littoral",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "000000008060e1c1",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "prise-contact-10.webp",
+      "nom": "prise-contact-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20560,
+      "transparence": false,
+      "sujet": {
+        "x": 1.5,
+        "y": 22.1,
+        "l": 80.9,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 3.9,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2010c28410c48400",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme haut/droite/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "prise-contact-11.webp",
+      "nom": "prise-contact-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 27090,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 52.9,
+        "l": 63.2,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        66
+      ],
+      "cadrage_css": "39% 66%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 36.5,
+        "bruit": 0.24,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LE CHAUDRON · Av. Leconte de Lisle SAINTE-CLOTILDE",
+        "blocs": 2,
+        "surface": 21.7,
+        "details": [
+          {
+            "texte": "LE CHAUDRON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Leconte de Lisle SAINTE-CLOTILDE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "000e0ea2c3630905",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "salle-classe.jpg",
+      "nom": "salle-classe",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 205841,
+      "transparence": false,
+      "sujet": {
+        "x": 74.5,
+        "y": 41.5,
+        "l": 25.3,
+        "h": 58,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        45
+      ],
+      "cadrage_css": "48% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 10.7,
+        "bruit": 0.34,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0eceae9ce4604a5",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "coeurs-suspendus.jpg",
+      "nom": "coeurs-suspendus",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 64865,
+      "transparence": false,
+      "sujet": {
+        "x": 2.9,
+        "y": 19.2,
+        "l": 93,
+        "h": 59.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 0.07,
+        "compression": 1.8,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d4b169692b9f9e60",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas/haut"
+      ]
+    },
+    {
+      "fichier": "septembre-mois-ker.png",
+      "nom": "septembre-mois-ker",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 707,
+      "ratio": "2.83",
+      "ratio_valeur": 2.829,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 287028,
+      "transparence": true,
+      "sujet": {
+        "x": 0.4,
+        "y": 20.3,
+        "l": 76.1,
+        "h": 60.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        46
+      ],
+      "cadrage_css": "40% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 56,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "04d9959697d5d114",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "cuisine-mere-filles.jpg",
+      "nom": "cuisine-mere-filles",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 307188,
+      "transparence": false,
+      "sujet": {
+        "x": 32.2,
+        "y": 22.5,
+        "l": 37.5,
+        "h": 73.2,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.49,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "693b3919599b9adb",
+      "drapeaux": [
+        "plat",
+        "3 visages"
+      ]
+    },
+    {
+      "fichier": "septembre-mois-ker-2.jpg",
+      "nom": "septembre-mois-ker-2",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 272535,
+      "transparence": false,
+      "sujet": {
+        "x": 6.5,
+        "y": 6.3,
+        "l": 87.5,
+        "h": 86.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        40
+      ],
+      "cadrage_css": "48% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 21.7,
+        "bruit": 0.49,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "PRÉSENTE · MANGE POU · TON KÈR · 15 RECETTES POUR CUISINER · AVEC MOINS DE SEL",
+        "blocs": 5,
+        "surface": 10.4,
+        "details": [
+          {
+            "texte": "PRÉSENTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MANGE POU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TON KÈR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "15 RECETTES POUR CUISINER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AVEC MOINS DE SEL",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d0b966561294b4c",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "recrutement-eleves.png",
+      "nom": "recrutement-eleves",
+      "drapeau": "autre",
+      "largeur": 1428,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.714,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 884595,
+      "transparence": false,
+      "sujet": {
+        "x": 3.6,
+        "y": 4.6,
+        "l": 86.2,
+        "h": 92.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        47
+      ],
+      "cadrage_css": "43% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 64.3,
+        "bruit": 0.31,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Pour les élèves de 6e et 5e · DEVIENS · AMBASSADEUR RICE · SANTÉ! · TU VEUX AGIR POUR TA SANTÉ ET CELLE DES · AUTRES ? TU ES CURIEUX•SE, MOTIVÉ•E, · ET TU AIMES",
+        "blocs": 30,
+        "surface": 40.4,
+        "details": [
+          {
+            "texte": "Pour les élèves de 6e et 5e",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DEVIENS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMBASSADEUR RICE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SANTÉ!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TU VEUX AGIR POUR TA SANTÉ ET CELLE DES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AUTRES ? TU ES CURIEUX•SE, MOTIVÉ•E,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET TU AIMES PARTAGER CE QUE TU APPRENDS ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INSCRIPTION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AVEC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© TA MISSION:",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARTICIPER À DES ATELIERS SYMPAS ET INTERACTIFS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES INFIRMIERES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1c4f5b78e359c034",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "charte-ambassadeurs.png",
+      "nom": "charte-ambassadeurs",
+      "drapeau": "autre",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 519055,
+      "transparence": true,
+      "sujet": {
+        "x": 13.9,
+        "y": 17,
+        "l": 67.2,
+        "h": 77.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        45
+      ],
+      "cadrage_css": "46% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 66.5,
+        "bruit": 0.3,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "CHARTE · DES AMBASSADEURS NUTRITION · APPRENDRE SUR L'ALIMENTATION, RESTER CURIEUX · INFORMER ET SENSIBILISER: TRANSMETTRE DES INFORMATIONS · CLAIRES ET ADAPTÉE",
+        "blocs": 15,
+        "surface": 22.5,
+        "details": [
+          {
+            "texte": "CHARTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES AMBASSADEURS NUTRITION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "APPRENDRE SUR L'ALIMENTATION, RESTER CURIEUX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INFORMER ET SENSIBILISER: TRANSMETTRE DES INFORMATIONS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CLAIRES ET ADAPTÉES.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENCOURAGER LE DIALOGUE: FAVORISER LES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÉCHANGES SUR L'ALIMENTATION SANS JUGEMENT.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S'IMPLIQUER ACTIVEMENT : PARTICIPER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AUX PROJETS ET ÉVÉNEMENTS SANTE DU COLLÈGE.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TRAVAILLER EN EQUIPE: COLLABORER AVEC LES AUTRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMBASSADEURS ET ENCADRANTS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DANS CE GROUPE, ON A LE DROIT:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4f0f33231f1b238c",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "themes-ateliers-theoriques-pratiques.jpg",
+      "nom": "themes-ateliers-theoriques-pratiques",
+      "drapeau": "lieu",
+      "largeur": 1440,
+      "hauteur": 1440,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 275619,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 42.6,
+        "l": 48.5,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        59
+      ],
+      "cadrage_css": "52% 59%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.73,
+        "compression": 1.42,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "wess et",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "wess et",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9d9b9ea4232762c9",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "kit-ambassadeurs.jpg",
+      "nom": "kit-ambassadeurs",
+      "drapeau": "autre",
+      "largeur": 475,
+      "hauteur": 672,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 66307,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 23,
+        "l": 96.7,
+        "h": 77,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        56
+      ],
+      "cadrage_css": "44% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 57.1,
+        "bruit": 0.9,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "475 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LIVRET DE L'AMBASSADEUR SANTÉ · Je crée ma BD \"nutri\" · PETIT MANUEL · WOW · NUTRITION · WWW.LEKIPDIET.RE",
+        "blocs": 6,
+        "surface": 21.3,
+        "details": [
+          {
+            "texte": "LIVRET DE L'AMBASSADEUR SANTÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Je crée ma BD \"nutri\"",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PETIT MANUEL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WOW",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NUTRITION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WWW.LEKIPDIET.RE",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "aab49690909aa94d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "quels-colleges.jpg",
+      "nom": "quels-colleges",
+      "drapeau": "autre",
+      "largeur": 479,
+      "hauteur": 302,
+      "ratio": "16:10",
+      "ratio_valeur": 1.586,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 25351,
+      "transparence": false,
+      "sujet": {
+        "x": 28.3,
+        "y": 16.8,
+        "l": 49.4,
+        "h": 66.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 85,
+        "bruit": 0.79,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "479 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Collège Bourbon · Collège Jean Albany · Collège les Aigrettes · Collège Terrain · FAYARD · College Alexandre · Monnet · La Plaine des Palmistes · Saint-Leu · Co",
+        "blocs": 13,
+        "surface": 11.5,
+        "details": [
+          {
+            "texte": "Collège Bourbon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Collège Jean Albany",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Collège les Aigrettes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Collège Terrain",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FAYARD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "College Alexandre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Monnet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Plaine des Palmistes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saint-Leu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Collège Aimé Césaire ©Э",
+            "niveau": "marque"
+          },
+          {
+            "texte": "© College",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Joseph Suacot",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0849336131190915",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "artrouv-lo-gou.jpg",
+      "nom": "artrouv-lo-gou",
+      "drapeau": "autre",
+      "largeur": 1600,
+      "hauteur": 1200,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 320925,
+      "transparence": false,
+      "sujet": {
+        "x": 16.1,
+        "y": 52.1,
+        "l": 61.3,
+        "h": 28.2,
+        "source": "visage"
+      },
+      "visages": 3,
+      "cadrage": [
+        47,
+        64
+      ],
+      "cadrage_css": "47% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 61.6,
+        "bruit": 1.02,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Vib's · ONEZONE · - HISO · BURGER · LENCERiA · lingerie · BRAZILIAN SHOES · KIABI · la mode d petits prix · Toilettes / Gabier · ulen u · Arct · Se Bijoutier d'",
+        "blocs": 19,
+        "surface": 7.7,
+        "details": [
+          {
+            "texte": "Vib's",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ONEZONE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- HISO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BURGER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LENCERiA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "lingerie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRAZILIAN SHOES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KIABI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "la mode d petits prix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Toilettes / Gabier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ulen u",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Arct",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "61c7c2925355923a",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "artrouv-lo-gou-2.jpg",
+      "nom": "artrouv-lo-gou-2",
+      "drapeau": "autre",
+      "largeur": 1484,
+      "hauteur": 866,
+      "ratio": "1.71",
+      "ratio_valeur": 1.714,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1055478,
+      "transparence": false,
+      "sujet": {
+        "x": 72.8,
+        "y": 38,
+        "l": 16.2,
+        "h": 60,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        51,
+        56
+      ],
+      "cadrage_css": "51% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 48.4,
+        "bruit": 1.04,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ARTROUV LO GOU · Les tutos, · MOISC · vendances · bijo ex · Julien d Orcel",
+        "blocs": 6,
+        "surface": 4,
+        "details": [
+          {
+            "texte": "ARTROUV LO GOU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Les tutos,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MOISC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vendances",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bijo ex",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Julien d Orcel",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8bcb9b795a9a9bbb",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "nou-test-zot.jpg",
+      "nom": "nou-test-zot",
+      "drapeau": "autre",
+      "largeur": 638,
+      "hauteur": 372,
+      "ratio": "1.72",
+      "ratio_valeur": 1.715,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 153687,
+      "transparence": false,
+      "sujet": {
+        "x": 7.7,
+        "y": 2.8,
+        "l": 68.1,
+        "h": 80.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 53.8,
+        "bruit": 0.54,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "638 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "MOIS · SANS · TABAC · -Questions · POUR · UN CHAMPIGNON · Lekip diet",
+        "blocs": 7,
+        "surface": 24,
+        "details": [
+          {
+            "texte": "MOIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TABAC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Questions",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UN CHAMPIGNON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lekip diet",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "363737333a313714",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "education-nutritionnelle.jpg",
+      "nom": "education-nutritionnelle",
+      "drapeau": "autre",
+      "largeur": 1600,
+      "hauteur": 1200,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 344353,
+      "transparence": false,
+      "sujet": {
+        "x": 23.4,
+        "y": 57.7,
+        "l": 51.6,
+        "h": 42.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        68
+      ],
+      "cadrage_css": "50% 68%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 43.3,
+        "bruit": 1.2,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "arg · 14917 · 3078 · 3179 · Votre sante) · FERTS · santé · nublique",
+        "blocs": 8,
+        "surface": 0.7,
+        "details": [
+          {
+            "texte": "arg",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "14917",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3078",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3179",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Votre sante)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FERTS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "santé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nublique",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "070fcecb999472e9",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "education-nutritionnelle-2.jpg",
+      "nom": "education-nutritionnelle-2",
+      "drapeau": "autre",
+      "largeur": 1036,
+      "hauteur": 428,
+      "ratio": "2.42",
+      "ratio_valeur": 2.421,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 839197,
+      "transparence": false,
+      "sujet": {
+        "x": 36,
+        "y": 3.3,
+        "l": 54.4,
+        "h": 79.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        44
+      ],
+      "cadrage_css": "54% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 42.6,
+        "bruit": 0.23,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "1036 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Cultiv · nout Santé",
+        "blocs": 2,
+        "surface": 62,
+        "details": [
+          {
+            "texte": "Cultiv",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nout Santé",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "41d9d81f09396585",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "prevention-sante.jpg",
+      "nom": "prevention-sante",
+      "drapeau": "autre",
+      "largeur": 1999,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 183465,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 22.1,
+        "l": 35.3,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 10.9,
+        "bruit": 0.19,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a5d2a4a5d2a5d225",
+      "drapeaux": [
+        "autre",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "planter-graines.jpg",
+      "nom": "planter-graines",
+      "drapeau": "autre",
+      "largeur": 1999,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 234563,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 19.1,
+        "l": 36.8,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        40
+      ],
+      "cadrage_css": "50% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.29,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a5d2a4a5d2a5d22d",
+      "drapeaux": [
+        "autre",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "prevention-sante-2.jpg",
+      "nom": "prevention-sante-2",
+      "drapeau": "autre",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 306380,
+      "transparence": false,
+      "sujet": {
+        "x": 75.4,
+        "y": 32.8,
+        "l": 24.6,
+        "h": 67.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        39,
+        49
+      ],
+      "cadrage_css": "39% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 34.9,
+        "bruit": 1.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "La santé par l'alimentation, l'activité physique, le bien être, on vous accompagne pour être EN FORME! · Dégustation · ICI ON APPREND A · COMPOSER · UN PETIT DÉ",
+        "blocs": 15,
+        "surface": 23.8,
+        "details": [
+          {
+            "texte": "La santé par l'alimentation, l'activité physique, le bien être, on vous accompagne pour être EN FORME!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Dégustation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ICI ON APPREND A",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COMPOSER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UN PETIT DÉJEUNER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lalent pare abolis con La *",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "yas ninge",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Source de",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Feculents",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Fruits ei",
+            "niveau": "marque"
+          },
+          {
+            "texte": "légumes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KNS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "bdd35b63cdc69cbc",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "document lisible"
+      ]
+    }
+  ]
+}

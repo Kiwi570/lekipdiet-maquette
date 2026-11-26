@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact : demander une animation à Lékip Diet</title>
+<meta name="description" content="Demandez une animation, un devis ou un accompagnement à Lékip Diet : 0692 62 62 23, lekipdiet@gmail.com.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lekipdiet-maquette.vercel.app/contact">
+<style>:root{--fond:#FBF6EA;--texte:#13393A;--voile-fond:#1F6E6F;--ouverture-fond:#FBF6EA;--menu-fond:#FBF6EA}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lékip Diet">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact : demander une animation à Lékip Diet">
+<meta property="og:description" content="Demandez une animation, un devis ou un accompagnement à Lékip Diet : 0692 62 62 23, lekipdiet@gmail.com.">
+<meta property="og:url" content="https://lekipdiet-maquette.vercel.app/contact">
+<meta property="og:image" content="https://lekipdiet-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter Lékip Diet">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"Lékip Diet","url":"https://lekipdiet-maquette.vercel.app/","telephone":"+262692626223","email":"lekipdiet@gmail.com","areaServed":"La Réunion","description":"Association réunionnaise de promotion et de prévention santé : animations diététiques, ateliers et dépistage, avec des diététiciens-nutritionnistes, des infirmiers et des enseignants en activité physique adaptée.","sameAs":["https://www.instagram.com/lekipdiet/","https://www.facebook.com/profile.php?id=61553753176569"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-avocat"><img src="/assets/images/logo/avocat.png" alt="" width="311" height="369"></span><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-logo" data-ouverture-objet><img class="piece piece--l" src="/assets/images/logo/l.png" alt="" style="left:0.0%;top:21.889%;width:9.259%;height:29.724%" data-piece="l"><img class="piece piece--e" src="/assets/images/logo/e.png" alt="" style="left:11.759%;top:20.968%;width:9.907%;height:62.673%" data-piece="e"><img class="piece piece--d" src="/assets/images/logo/d.png" alt="" style="left:21.204%;top:58.756%;width:16.574%;height:41.244%" data-piece="d"><img class="piece piece--k" src="/assets/images/logo/k.png" alt="" style="left:25.926%;top:19.585%;width:11.481%;height:33.641%" data-piece="k"><img class="piece piece--coeur" src="/assets/images/logo/coeur.png" alt="" style="left:38.241%;top:0.0%;width:7.963%;height:19.124%" data-piece="coeur"><img class="piece piece--i" src="/assets/images/logo/i.png" alt="" style="left:39.167%;top:22.12%;width:4.444%;height:77.88%" data-piece="i"><img class="piece piece--e2" src="/assets/images/logo/e2.png" alt="" style="left:45.741%;top:66.59%;width:9.815%;height:33.41%" data-piece="e2"><img class="piece piece--p" src="/assets/images/logo/p.png" alt="" style="left:46.019%;top:18.433%;width:10.37%;height:34.793%" data-piece="p"><img class="piece piece--t" src="/assets/images/logo/t.png" alt="" style="left:51.296%;top:50.0%;width:14.907%;height:50.0%" data-piece="t"><img class="piece piece--avocat" src="/assets/images/logo/avocat.png" alt="" style="left:71.204%;top:14.516%;width:28.796%;height:85.023%" data-piece="avocat"></div>
+  <p class="ouverture-ligne">Salut zot toute !</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Lékip Diet, accueil">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="132px" alt="" width="240" height="96">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ki-sa-nou-le" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li><a href="/nos-actions" data-libelle="Nos actions">Nos actions</a></li><li><a href="/nos-projets" data-libelle="Nos projets">Nos projets</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une animation</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ki-sa-nou-le" class="menu-lien" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li style="--i:2"><a href="/nos-actions" class="menu-lien" data-libelle="Nos actions">Nos actions</a></li><li style="--i:3"><a href="/nos-projets" class="menu-lien" data-libelle="Nos projets">Nos projets</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+262692626223">Appeler 0692 62 62 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-contact ecran" id="debut">
+  <div class="ouv-texte">
+    <h1 class="titre-geant titre-lignes" data-anime="gsap"><span class="tl-masque"><span class="tl ">Parlons de votre animation</span></span></h1>
+    <p class="ouv-intro" data-anime="gsap">Une école, une commune, une entreprise, un événement ? Écrivez-nous ou appelez-nous.</p>
+    <dl class="coordonnees" data-anime="gsap">
+      <div><dt>Téléphone</dt><dd><a class="coordonnee" href="tel:+262692626223" data-info-cle>0692 62 62 23</a></dd></div>
+      <div><dt>E-mail</dt><dd><a class="coordonnee coordonnee--email" href="mailto:lekipdiet@gmail.com">lekipdiet@gmail.com</a></dd></div>
+    </dl>
+    <p class="ouv-actions" data-anime="gsap"><a class="bouton" href="#demande" data-action-principale data-sans-transition>Demander une animation</a></p>
+  </div>
+  <div class="ouv-contact-visuel">
+    <figure class="media ouv-contact-photo" data-grok data-iris-centre data-fx="zoom" data-fx-force="8" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/grok/contact-960.webp" srcset="/assets/images/grok/contact-640.webp 640w, /assets/images/grok/contact-960.webp 960w" sizes="(max-width: 760px) 92vw, 38vw" alt="Une table au soleil avec un panier de fruits, un carnet et un verre d&#39;eau" width="960" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <span class="contact-fruit contact-fruit--1" aria-hidden="true" data-effet="fruits-contact"><svg class="fruit-svg " viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 6 C 70 10, 84 34, 84 60 C 84 84, 68 96, 50 96 C 32 96, 16 84, 16 60 C 16 34, 30 10, 50 6 Z" fill="#E8A33A"/>
+    <path d="M50 20 C 62 24, 70 42, 70 60 C 70 78, 60 86, 50 86 C 40 86, 30 78, 30 60 C 30 42, 38 24, 50 20 Z" fill="#F07A55"/>
+    <g fill="#3A2418"><circle cx="46" cy="50" r="3"/><circle cx="54" cy="56" r="3"/><circle cx="46" cy="62" r="3"/><circle cx="54" cy="68" r="3"/><circle cx="50" cy="44" r="3"/><circle cx="50" cy="74" r="3"/></g></svg></span>
+    <span class="contact-fruit contact-fruit--2" aria-hidden="true"><svg class="fruit-svg " viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 88 C 18 66, 8 46, 14 30 C 20 14, 42 12, 50 28 C 58 12, 80 14, 86 30 C 92 46, 82 66, 50 88 Z" fill="#D02860"/></svg></span>
+  </div>
+</section>
+<section class="demande conteneur" id="demande">
+  <div class="demande-tete">
+    <h2 class="titre-section" data-anime="lignes">Votre demande, en trois étapes</h2>
+    <p class="etapes-annonce" data-anime>1. Pour qui · 2. Quoi · 3. Vos coordonnées</p>
+  </div>
+  <div class="demande-grille">
+    <form class="formulaire" data-formulaire data-etapes action="#" novalidate>
+      <fieldset class="etape-form" data-etape="1">
+        <legend><span class="etape-num" aria-hidden="true">1</span> Pour qui ?</legend>
+        <div class="champ"><label for="f-sujet">Votre demande concerne</label>
+          <select id="f-sujet" name="sujet"><option value="animation">Une animation</option><option value="ambassadeurs">Les Ambassadeurs Santé (collège)</option><option value="marmay">Un accompagnement Nutrition Marmay</option><option value="livret">Le livret Mange pou ton kèr</option><option value="projet">Un projet à construire ensemble</option></select></div>
+        <fieldset class="choix" data-pour-sujet="animation">
+          <legend>Public</legend>
+          <div class="choix-grille"><label class="choix-carte"><input type="radio" name="public" value="enfants" checked><span>Enfants</span></label><label class="choix-carte"><input type="radio" name="public" value="grand-public"><span>Grand public</span></label><label class="choix-carte"><input type="radio" name="public" value="seniors"><span>Seniors</span></label><label class="choix-carte"><input type="radio" name="public" value="salaries"><span>Salariés</span></label><label class="choix-carte"><input type="radio" name="public" value="collectivites"><span>Collectivités</span></label></div>
+        </fieldset>
+        <fieldset class="choix" data-pour-sujet="livret" hidden>
+          <legend>Version du livret</legend>
+          <div class="choix-grille"><label class="choix-carte"><input type="radio" name="version" value="ebook" checked><span>Numérique, 5,90 €</span></label><label class="choix-carte"><input type="radio" name="version" value="papier"><span>Papier, 10 €</span></label></div>
+        </fieldset>
+        <p class="etape-nav"><button type="button" class="bouton" data-suivant>Étape suivante</button></p>
+      </fieldset>
+      <fieldset class="etape-form" data-etape="2">
+        <legend><span class="etape-num" aria-hidden="true">2</span> Quelle animation ?</legend>
+        <fieldset class="choix">
+          <legend>Formats qui vous intéressent</legend>
+          <div class="choix-grille"><label class="choix-carte"><input type="checkbox" name="format" value="ateliers-ludiques"><span>Ateliers ludiques</span></label><label class="choix-carte"><input type="checkbox" name="format" value="ateliers-culinaires"><span>Ateliers culinaires</span></label><label class="choix-carte"><input type="checkbox" name="format" value="village-sante"><span>Village santé</span></label><label class="choix-carte"><input type="checkbox" name="format" value="degustations"><span>Dégustations</span></label><label class="choix-carte"><input type="checkbox" name="format" value="velo-smoothie"><span>Vélo à smoothie</span></label><label class="choix-carte"><input type="checkbox" name="format" value="depistage"><span>Dépistage</span></label><label class="choix-carte"><input type="checkbox" name="format" value="nsp"><span>Je ne sais pas encore</span></label></div>
+        </fieldset>
+        <div class="champs-ligne">
+          <div class="champ"><label for="f-commune">Commune ou lieu</label><input id="f-commune" name="commune" autocomplete="address-level2"></div>
+          <div class="champ"><label for="f-periode">Période souhaitée</label><input id="f-periode" name="periode" aria-describedby="f-periode-aide"><p class="champ-aide" id="f-periode-aide">Par exemple : un samedi de mars, la semaine du goût…</p></div>
+          <div class="champ"><label for="f-participants">Nombre de participants (environ)</label><input id="f-participants" name="participants" type="number" min="1" inputmode="numeric"></div>
+        </div>
+        <p class="etape-nav"><button type="button" class="bouton bouton--contour" data-precedent>Étape précédente</button><button type="button" class="bouton" data-suivant>Étape suivante</button></p>
+      </fieldset>
+      <fieldset class="etape-form" data-etape="3">
+        <legend><span class="etape-num" aria-hidden="true">3</span> Vos coordonnées</legend>
+        <div class="champs-ligne">
+          <div class="champ"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div class="champ"><label for="f-structure">Structure (école, mairie, entreprise…)</label><input id="f-structure" name="structure" autocomplete="organization"></div>
+          <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email-contact" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="4"></textarea></div>
+        <p class="mention-donnees">Vos informations servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        <p class="etape-nav"><button type="button" class="bouton bouton--contour" data-precedent>Étape précédente</button><button type="submit" class="bouton">Envoyer la demande</button></p>
+      </fieldset>
+      <p data-message-envoi data-texte="Demande simulée : rien n&#39;a été envoyé. Sur le site final, elle partira vers Lékip Diet." role="status" tabindex="-1" hidden></p>
+    </form>
+    <aside class="recap" aria-live="polite" data-recap>
+      <p class="recap-titre">Récapitulatif</p>
+      <dl>
+        <div><dt>Demande</dt><dd data-recap-sujet>Une animation</dd></div>
+        <div><dt>Public</dt><dd data-recap-public>Enfants</dd></div>
+        <div><dt>Formats</dt><dd data-recap-formats>Rien de choisi pour l&#39;instant.</dd></div>
+      </dl>
+      <p class="recap-tel">Ou appelez-nous <a href="tel:+262692626223">0692 62 62 23</a></p>
+    </aside>
+  </div>
+</section>
+<section class="contact-lettre bande-lagon" id="lettre">
+  <div class="conteneur contact-lettre-grille">
+    <div class="appel-avocat" data-effet="coucou" aria-hidden="true"><img src="/assets/images/logo/avocat.png" alt="" width="311" height="369" loading="lazy"></div>
+    <form class="lettre" id="lettre-contact" data-formulaire data-lettre action="#" novalidate>
+  <p class="lettre-titre">La lettre de Lékip Diet</p>
+  <p class="lettre-texte">Actualités et recettes, de temps en temps.</p>
+  <div class="lettre-ligne">
+    <div class="champ"><label for="lettre-contact-email" class="visuellement-cache">Votre adresse e-mail</label><input id="lettre-contact-email" name="email" type="email" autocomplete="email" placeholder="Votre adresse e-mail" required></div>
+    <button type="submit" class="bouton bouton--clair">S&#39;abonner</button>
+  </div>
+  <p class="lettre-donnees">Votre adresse sert seulement à envoyer la lettre. Politique de confidentialité : à compléter.</p>
+  <p data-message-envoi data-texte="Inscription simulée : rien n&#39;a été envoyé. Sur le site final, l&#39;adresse rejoindra la lettre de Lékip Diet." role="status" tabindex="-1" hidden></p>
+</form>
+    <div class="contact-reseaux">
+      <h2 class="titre-section titre-section--petit" data-anime="lignes">Nous suivre</h2>
+      <ul data-anime="cascade"><li><a class="bouton bouton--clair" href="https://www.instagram.com/lekipdiet/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a class="bouton bouton--clair" href="https://www.facebook.com/profile.php?id=61553753176569" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+  </div>
+  <img class="bande-motif" src="/assets/images/motif-lagon-600.webp" alt="" aria-hidden="true" width="600" height="600" loading="lazy">
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="180px" alt="Lékip Diet" width="240" height="96" loading="lazy">
+      <p>Association de promotion et de prévention santé à La Réunion.</p>
+      <p class="pied-marmay">Opérateur Nord de Nutrition Marmay, avec l&#39;ARS La Réunion</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+262692626223">0692 62 62 23</a><br><a href="mailto:lekipdiet@gmail.com">lekipdiet@gmail.com</a></p>
+      <p><strong>Nous suivre</strong></p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lekipdiet/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61553753176569" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ki-sa-nou-le" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li><a href="/nos-actions" data-libelle="Nos actions">Nos actions</a></li><li><a href="/nos-projets" data-libelle="Nos projets">Nos projets</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les demandes, l&#39;inscription à la lettre et la commande du livret sont simulées.</p><p>© Lékip Diet</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+262692626223">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Faire une demande</a>
+</div>
+</body>
+</html>

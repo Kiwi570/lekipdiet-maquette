@@ -1,0 +1,212 @@
+{
+  "client": "Lékip Diet",
+  "activite": "santé",
+  "direction": "Salut zot toute",
+  "date": "2026-11-26T09:56:38.339Z",
+  "images": [
+    {
+      "nom": "public-enfants",
+      "fichier": "public-enfants.jpg",
+      "page": "accueil",
+      "emplacement": "Pour qui ? Enfants (et page Nos actions)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of the two small hands of one schoolchild placing a small pineapple, bananas, lychees and a pale green chayote into bright colourful bowls on a light wooden school table, only those two small hands in the frame, nobody's face, cheerful classroom daylight. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-grand-public",
+      "fichier": "public-grand-public.jpg",
+      "page": "accueil",
+      "emplacement": "Pour qui ? Grand public",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A colourful covered market stall on a tropical island piled high with pineapples, bananas, chayotes, red chillies, lychees and bunches of leafy greens in woven palm baskets, a shopper's woven basket in the foreground, nobody visible, warm morning light under a corrugated roof. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-seniors",
+      "fichier": "public-seniors.jpg",
+      "page": "accueil",
+      "emplacement": "Pour qui ? Seniors",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "The two weathered hands of one elderly person peeling a pale green chayote over a wooden chopping board on a kitchen table, a bowl of fresh herbs and a small pumpkin beside it, soft window light, only those two hands in the frame, no face. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-salaries",
+      "fichier": "public-salaries.jpg",
+      "page": "accueil",
+      "emplacement": "Pour qui ? Salariés",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A bright office break-room table by a large window with a ceramic bowl of tropical fruits, a glass carafe of water with lime slices, two empty glasses and a closed plain notebook, green plants, nobody in the room, calm and fresh. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-collectivites",
+      "fichier": "public-collectivites.jpg",
+      "page": "accueil",
+      "emplacement": "Pour qui ? Collectivités",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small shared vegetable garden at the foot of low colourful apartment buildings, raised wooden beds with young leafy plants and a trellis covered with chayote vines, green volcanic peaks in the distance, morning light, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "format-ateliers-ludiques",
+      "fichier": "format-ateliers-ludiques.jpg",
+      "page": "nos-actions",
+      "emplacement": "Format : ateliers ludiques",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A playful health workshop table seen from above: small open glass jars with cinnamon, vanilla pods, ginger, mint and dried chilli to smell, colourful game cards lying face down, a wooden die with dots, a small pineapple, on a bright lime green tablecloth. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "format-atelier-culinaire",
+      "fichier": "format-atelier-culinaire.jpg",
+      "page": "nos-actions",
+      "emplacement": "Format : ateliers culinaires",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Overhead view of two hands of one person slicing a small Victoria pineapple on a pale wooden board, around it bowls of sliced papaya, passion fruit halves, fresh mint and a grater, on a bright yellow tropical-print oilcloth, only those two hands in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "format-village-sante",
+      "fichier": "format-village-sante.jpg",
+      "page": "nos-actions",
+      "emplacement": "Format : village santé",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "An outdoor health fair on a lawn under large tropical shade trees: several white canopy tents with tables of fresh fruit, water jugs and plain blank boards, dappled sunlight, people only as a few distant blurred silhouettes seen from behind, festive but calm. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "format-depistage",
+      "fichier": "format-depistage.jpg",
+      "page": "nos-actions",
+      "emplacement": "Format : dépistage",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A clean folding table under a white tent at a health stand: an automatic blood-pressure monitor with a blank dark display and its cuff neatly coiled, a box of disposable gloves, a glass of water and a small potted plant, nobody, soft bright light. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-ki-sa-nou-le",
+      "fichier": "ouverture-ki-sa-nou-le.jpg",
+      "page": "ki-sa-nou-le",
+      "emplacement": "Ouverture de Ki sa nou lé (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-ki-sa-nou-le",
+      "fichier": "ouverture-ki-sa-nou-le-mobile.jpg",
+      "page": "ki-sa-nou-le",
+      "emplacement": "Ouverture de Ki sa nou lé (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-nos-projets",
+      "fichier": "ouverture-nos-projets.jpg",
+      "page": "nos-projets",
+      "emplacement": "Ouverture de Nos projets (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-nos-projets",
+      "fichier": "ouverture-nos-projets-mobile.jpg",
+      "page": "nos-projets",
+      "emplacement": "Ouverture de Nos projets (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact",
+      "fichier": "contact.jpg",
+      "page": "contact",
+      "emplacement": "Ouverture de Contact",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A sunny outdoor wooden table with a woven palm basket of tropical fruits, a closed plain notebook with a pencil, a glass of water with a lime slice, shadows of palm leaves across the table, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

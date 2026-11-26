@@ -1,0 +1,416 @@
+[
+ {
+  "source": "recu/lekipdiet-recu/logo-clair.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Lékip Diet"
+ },
+ {
+  "source": "recu/lekipdiet-recu/logo-sombre.png",
+  "nom": "logo-cgss",
+  "role": "logo",
+  "alt": "CGSS Réunion, Caisse générale de sécurité sociale"
+ },
+ {
+  "source": "recu/lekipdiet-recu/education-nutritionnelle-2.jpg",
+  "nom": "logo-kns",
+  "role": "logo",
+  "alt": "Kultiv nout santé"
+ },
+ {
+  "source": "recu/lekipdiet-recu/septembre-mois-ker.png",
+  "nom": "logo-mois-du-ker",
+  "role": "logo",
+  "alt": "Mois du Kèr"
+ },
+ {
+  "source": "recu/lekipdiet-recu/themes-ateliers-theoriques-pratiques.jpg",
+  "nom": "accueil-atelier",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "cadrage": [
+   50,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Atelier cuisine vu de dessus : des mains d'enfants râpent une courgette et mélangent une pâte au chocolat sur une nappe à ananas",
+  "largeurs": [
+   640,
+   1024,
+   1280
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/prevention-sante-2.jpg",
+  "nom": "stand-degustation",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   55
+  ],
+  "beaute": 3,
+  "alt": "Stand Dégustation de Kultiv nout santé : fruits péi, féculents et produits laitiers pour apprendre à composer un petit-déjeuner",
+  "largeurs": [
+   640,
+   860
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/most-2.jpg",
+  "nom": "equipe-stand",
+  "role": "galerie",
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   42
+  ],
+  "beaute": 3,
+  "alt": "Trois membres de Lékip Diet en t-shirt citron derrière le stand rose Artrouv lo gou",
+  "largeurs": [
+   640,
+   1000
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/artrouv-lo-gou.jpg",
+  "nom": "artrouv-jeunes",
+  "role": "galerie",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   60
+  ],
+  "beaute": 3,
+  "alt": "Des jeunes autour du stand Artrouv lo gou, pendant le Mois sans tabac",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/artrouv-lo-gou-2.jpg",
+  "nom": "artrouv-stand",
+  "role": "vignette",
+  "ratio": "4:3",
+  "cadrage": [
+   62,
+   60
+  ],
+  "beaute": 2,
+  "alt": "Le stand Artrouv lo gou installé dans une galerie commerciale"
+ },
+ {
+  "source": "recu/lekipdiet-recu/nou-test-zot.jpg",
+  "nom": "artrouv-questions",
+  "role": "vignette",
+  "ratio": "16:10",
+  "cadrage": [
+   45,
+   50
+  ],
+  "beaute": 2,
+  "alt": "Questions pour un champignon : l'avocat du Mois sans tabac",
+  "largeurs": [
+   400,
+   595
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/education-nutritionnelle.jpg",
+  "nom": "kns-presentation",
+  "role": "galerie",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Présentation de Kultiv nout santé dans une cour d'école de Saint-Denis, avec la ville et l'ARS, devant les enfants",
+  "largeurs": [
+   800,
+   1200,
+   1600
+  ]
+ },
+ {
+  "source": "recu/lekipdiet-recu/septembre-mois-ker-2.jpg",
+  "nom": "livret-couverture",
+  "role": "produit",
+  "ratio": "5:7",
+  "largeurs": [
+   480,
+   800
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Couverture du livret Mange pou ton kèr : 15 recettes pour cuisiner avec moins de sel"
+ },
+ {
+  "source": "recu/lekipdiet-recu/recrutement-eleves.png",
+  "nom": "ambassadeurs-affiche",
+  "role": "vignette",
+  "ratio": "5:7",
+  "largeurs": [
+   480,
+   960
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Affiche Deviens ambassadeur ou ambassadrice santé, pour les élèves de collège"
+ },
+ {
+  "source": "recu/lekipdiet-recu/charte-ambassadeurs.png",
+  "nom": "ambassadeurs-charte",
+  "role": "vignette",
+  "ratio": "5:7",
+  "largeurs": [
+   480,
+   960
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Charte des ambassadeurs nutrition, construite avec les élèves"
+ },
+ {
+  "source": "recu/lekipdiet-recu/kit-ambassadeurs.jpg",
+  "nom": "ambassadeurs-kit",
+  "role": "vignette",
+  "ratio": "5:7",
+  "largeurs": [
+   480
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 2,
+  "alt": "Petit manuel nutrition du kit des ambassadeurs santé"
+ },
+ {
+  "source": "recu/lekipdiet-recu/planter-graines.jpg",
+  "nom": "motif-lagon",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   600
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": ""
+ },
+ {
+  "source": "recu/grok/public-enfants.jpg",
+  "nom": "grok/public-enfants",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "accueil",
+  "emplacement": "Pour qui ? Enfants (et page Nos actions)",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Des mains d'enfant rangent des fruits péi dans des bols colorés",
+  "consigne_scene": "Close-up of the two small hands of one schoolchild placing a small pineapple, bananas, lychees and a pale green chayote into bright colourful bowls on a light wooden school table, only those two small hands in the frame, nobody's face, cheerful classroom daylight",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/public-grand-public.jpg",
+  "nom": "grok/public-grand-public",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "accueil",
+  "emplacement": "Pour qui ? Grand public",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Un étal de marché couvert, plein de fruits et légumes péi",
+  "consigne_scene": "A colourful covered market stall on a tropical island piled high with pineapples, bananas, chayotes, red chillies, lychees and bunches of leafy greens in woven palm baskets, a shopper's woven basket in the foreground, nobody visible, warm morning light under a corrugated roof",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/public-seniors.jpg",
+  "nom": "grok/public-seniors",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "accueil",
+  "emplacement": "Pour qui ? Seniors",
+  "priorite": "Indispensable",
+  "beaute": 5,
+  "alt": "Des mains âgées épluchent un chouchou sur une planche en bois",
+  "consigne_scene": "The two weathered hands of one elderly person peeling a pale green chayote over a wooden chopping board on a kitchen table, a bowl of fresh herbs and a small pumpkin beside it, soft window light, only those two hands in the frame, no face",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/public-salaries.jpg",
+  "nom": "grok/public-salaries",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "accueil",
+  "emplacement": "Pour qui ? Salariés",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Une table de pause au bureau avec une coupe de fruits et une carafe d'eau",
+  "consigne_scene": "A bright office break-room table by a large window with a ceramic bowl of tropical fruits, a glass carafe of water with lime slices, two empty glasses and a closed plain notebook, green plants, nobody in the room, calm and fresh",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/public-collectivites.jpg",
+  "nom": "grok/public-collectivites",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "accueil",
+  "emplacement": "Pour qui ? Collectivités",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Un jardin partagé au pied d'immeubles colorés, avec une treille de chouchous",
+  "consigne_scene": "A small shared vegetable garden at the foot of low colourful apartment buildings, raised wooden beds with young leafy plants and a trellis covered with chayote vines, green volcanic peaks in the distance, morning light, nobody",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/format-ateliers-ludiques.jpg",
+  "nom": "grok/format-ateliers-ludiques",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "nos-actions",
+  "emplacement": "Format : ateliers ludiques",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Un jeu d'atelier : petits pots d'épices à sentir, cartes retournées et un ananas",
+  "consigne_scene": "A playful health workshop table seen from above: small open glass jars with cinnamon, vanilla pods, ginger, mint and dried chilli to smell, colourful game cards lying face down, a wooden die with dots, a small pineapple, on a bright lime green tablecloth",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/format-atelier-culinaire.jpg",
+  "nom": "grok/format-atelier-culinaire",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "nos-actions",
+  "emplacement": "Format : ateliers culinaires",
+  "priorite": "Indispensable",
+  "beaute": 5,
+  "alt": "Des mains tranchent un ananas Victoria, entourées de papaye et de fruits de la passion",
+  "consigne_scene": "Overhead view of two hands of one person slicing a small Victoria pineapple on a pale wooden board, around it bowls of sliced papaya, passion fruit halves, fresh mint and a grater, on a bright yellow tropical-print oilcloth, only those two hands in the frame",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/format-village-sante.jpg",
+  "nom": "grok/format-village-sante",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "nos-actions",
+  "emplacement": "Format : village santé",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Un village santé en plein air : tentes blanches sous de grands arbres",
+  "consigne_scene": "An outdoor health fair on a lawn under large tropical shade trees: several white canopy tents with tables of fresh fruit, water jugs and plain blank boards, dappled sunlight, people only as a few distant blurred silhouettes seen from behind, festive but calm",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/format-depistage.jpg",
+  "nom": "grok/format-depistage",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "nos-actions",
+  "emplacement": "Format : dépistage",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Une table de dépistage : tensiomètre, gants et verre d'eau sous une tente",
+  "consigne_scene": "A clean folding table under a white tent at a health stand: an automatic blood-pressure monitor with a blank dark display and its cuff neatly coiled, a box of disposable gloves, a glass of water and a small potted plant, nobody, soft bright light",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/grok/ouverture-ki-sa-nou-le.jpg",
+  "source_mobile": "recu/grok/ouverture-ki-sa-nou-le-mobile.jpg",
+  "nom": "grok/ouverture-ki-sa-nou-le",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "ki-sa-nou-le",
+  "emplacement": "Ouverture de Ki sa nou lé",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Deux mains tiennent une poignée de terre d'où sort une jeune pousse",
+  "consigne_scene": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame",
+  "largeurs": [
+   640,
+   1280,
+   1792
+  ]
+ },
+ {
+  "source": "recu/grok/ouverture-nos-projets.jpg",
+  "source_mobile": "recu/grok/ouverture-nos-projets-mobile.jpg",
+  "nom": "grok/ouverture-nos-projets",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "nos-projets",
+  "emplacement": "Ouverture de Nos projets",
+  "priorite": "Indispensable",
+  "beaute": 5,
+  "alt": "Un potager d'école avec ses bacs de légumes, une treille et les montagnes au loin",
+  "consigne_scene": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody",
+  "largeurs": [
+   640,
+   1280,
+   1792
+  ]
+ },
+ {
+  "source": "recu/grok/contact.jpg",
+  "nom": "grok/contact",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "contact",
+  "emplacement": "Ouverture de Contact",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Une table au soleil avec un panier de fruits, un carnet et un verre d'eau",
+  "consigne_scene": "A sunny outdoor wooden table with a woven palm basket of tropical fruits, a closed plain notebook with a pencil, a glass of water with a lime slice, shadows of palm leaves across the table, nobody",
+  "largeurs": [
+   640,
+   960
+  ]
+ }
+]

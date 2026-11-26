@@ -1,0 +1,309 @@
+{
+  "date": "2026-11-26T10:47:39.765Z",
+  "plan": "/home/claude/lekipdiet-maquette/plan-images.json",
+  "attendus": 14,
+  "recus": 14,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "ouverture-ki-sa-nou-le.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "ouverture-ki-sa-nou-le-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "ouverture-nos-projets.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "ouverture-nos-projets-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/public-enfants",
+      "attendu": "public-enfants.jpg",
+      "fichier": "public-enfants.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/public-grand-public",
+      "attendu": "public-grand-public.jpg",
+      "fichier": "public-grand-public.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/public-seniors",
+      "attendu": "public-seniors.jpg",
+      "fichier": "public-seniors.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/public-salaries",
+      "attendu": "public-salaries.jpg",
+      "fichier": "public-salaries.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/public-collectivites",
+      "attendu": "public-collectivites.jpg",
+      "fichier": "public-collectivites.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/format-ateliers-ludiques",
+      "attendu": "format-ateliers-ludiques.jpg",
+      "fichier": "format-ateliers-ludiques.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/format-atelier-culinaire",
+      "attendu": "format-atelier-culinaire.jpg",
+      "fichier": "format-atelier-culinaire.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/format-village-sante",
+      "attendu": "format-village-sante.jpg",
+      "fichier": "format-village-sante.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/format-depistage",
+      "attendu": "format-depistage.jpg",
+      "fichier": "format-depistage.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/ouverture-ki-sa-nou-le",
+      "attendu": "ouverture-ki-sa-nou-le.jpg",
+      "fichier": "ouverture-ki-sa-nou-le.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ouverture-ki-sa-nou-le",
+      "mobile": true,
+      "attendu": "ouverture-ki-sa-nou-le-mobile.jpg",
+      "fichier": "ouverture-ki-sa-nou-le-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Two cupped hands of one person holding a handful of dark rich soil with a tiny bright green sprout, placed in the right half of the frame, blurred lush tropical garden and green volcanic slopes behind, warm morning light, only those two hands in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ouverture-nos-projets",
+      "attendu": "ouverture-nos-projets.jpg",
+      "fichier": "ouverture-nos-projets.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ouverture-nos-projets",
+      "mobile": true,
+      "attendu": "ouverture-nos-projets-mobile.jpg",
+      "fichier": "ouverture-nos-projets-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An empty school vegetable garden on a tropical island: raised wooden beds of leafy greens and herbs, a chayote vine on a trellis, a few watering cans, a low wall painted with bright abstract colours, palm trees and green volcanic peaks in the distance, morning light, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, joyful, warm and sunny mood, palette of warm coconut cream, deep lagoon teal, fresh lime green, with small raspberry pink and turmeric yellow accents, bright tropical morning light with soft natural shadows, tactile pale wood, woven palm baskets, cotton cloth and fresh produce, set in a green tropical island of the Indian Ocean, with lush volcanic mountain slopes in the distance on a bright sunny morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact",
+      "attendu": "contact.jpg",
+      "fichier": "contact.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

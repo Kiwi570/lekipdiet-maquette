@@ -1,0 +1,12 @@
+[
+  { "cle": "ateliers-ludiques", "nom": "Ateliers ludiques", "image": "grok/format-ateliers-ludiques", "alt": "Un jeu d'atelier : petits pots d'épices à sentir, cartes retournées et un ananas",
+    "texte": "La théorie, mais en jouant : quiz, tests du goût et de l'odorat, défis." },
+  { "cle": "ateliers-culinaires", "nom": "Ateliers culinaires", "image": "grok/format-atelier-culinaire", "alt": "Des mains tranchent un ananas Victoria, entourées de papaye et de fruits de la passion",
+    "texte": "On met la main à la pâte, avec des recettes simples." },
+  { "cle": "village-sante", "nom": "Village santé", "image": "grok/format-village-sante", "alt": "Un village santé en plein air : tentes blanches sous de grands arbres",
+    "texte": "Plusieurs stands réunis au même endroit, le temps d'un événement." },
+  { "cle": "degustations", "nom": "Dégustations", "image": "stand-degustation", "alt": "Stand Dégustation de Kultiv nout santé : fruits péi, féculents et produits laitiers pour composer un petit-déjeuner",
+    "texte": "Goûter pour comprendre : ici, apprendre à composer un petit-déjeuner." },
+  { "cle": "velo-smoothie", "nom": "Vélo à smoothie", "image": "", "alt": "",
+    "texte": "On pédale, le blender tourne : le smoothie devient une leçon de nutrition." }
+]

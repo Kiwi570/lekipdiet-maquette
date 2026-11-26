@@ -1,0 +1,30 @@
+{
+  "siteActuel": "www.lekipdiet.re",
+  "pagesTypes": [
+    "/",
+    "/ki-sa-nou-le",
+    "/nos-actions",
+    "/nos-projets",
+    "/contact"
+  ],
+  "effets": [
+    "fruits",
+    "pour-qui",
+    "graines",
+    "rangee",
+    "velo",
+    "livret",
+    "coucou",
+    "mosaique",
+    "blocs-image",
+    "facon",
+    "themes",
+    "ile",
+    "etapes",
+    "fruits-contact",
+    "badge"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
+}

@@ -1,0 +1,17 @@
+[
+  { "cle": "enfants", "nom": "Enfants", "pour": "pour les enfants", "sous": "De la maternelle au lycée", "image": "grok/public-enfants", "alt": "Des mains d'enfant rangent des fruits péi dans des bols colorés",
+    "texte": "Des animations ludiques sur l'alimentation et les produits locaux.",
+    "themes": ["Alimentation", "Produits locaux", "Petit-déjeuner"], "projets": ["kultiv-nout-sante", "ambassadeurs-sante", "mois-du-ker"] },
+  { "cle": "grand-public", "nom": "Grand public", "pour": "pour le grand public", "sous": "Marchés, quartiers, événements", "image": "grok/public-grand-public", "alt": "Un étal de marché couvert, plein de fruits et légumes péi",
+    "texte": "Des ateliers sur les marchés, dans les quartiers et lors d'événements.",
+    "themes": ["Marchés", "Quartiers", "Événements"], "projets": ["artrouv-lo-gou"] },
+  { "cle": "seniors", "nom": "Seniors", "pour": "pour les seniors", "sous": "Bien vieillir", "image": "grok/public-seniors", "alt": "Des mains âgées épluchent un chouchou sur une planche en bois",
+    "texte": "Bien vieillir : autonomie, mémoire et plaisir de manger.",
+    "themes": ["Autonomie", "Mémoire", "Plaisir de manger"], "projets": [] },
+  { "cle": "salaries", "nom": "Salariés", "pour": "pour les salariés", "sous": "En entreprise", "image": "grok/public-salaries", "alt": "Une table de pause au bureau avec une coupe de fruits et une carafe d'eau",
+    "texte": "Des ateliers ou des conférences en entreprise, sur le bien-être au travail.",
+    "themes": ["Ateliers", "Conférences", "Bien-être au travail"], "projets": [] },
+  { "cle": "collectivites", "nom": "Collectivités", "pour": "pour une collectivité", "sous": "Communes et structures partenaires", "image": "grok/public-collectivites", "alt": "Un jardin partagé au pied d'immeubles colorés, avec une treille de chouchous",
+    "texte": "Des projets sur mesure de santé publique et d'éducation alimentaire, notamment avec les contrats locaux de santé (CLS).",
+    "themes": ["Santé publique", "Éducation alimentaire", "Contrats locaux de santé"], "projets": ["kultiv-nout-sante", "nutrition-marmay"] }
+]

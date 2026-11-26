@@ -1,0 +1,7 @@
+[
+  { "nom": "ARS La Réunion et Promotion Santé Réunion", "projet": "Nutrition Marmay", "ancre": "nutrition-marmay", "icone": "avocat" },
+  { "nom": "Ville de Saint-Denis, Direction de la Santé", "projet": "Kultiv nout santé", "ancre": "kultiv-nout-sante", "logo": "logo-kns" },
+  { "nom": "CGSS Réunion", "projet": "Artrouv lo gou, Ambassadeurs Santé", "ancre": "artrouv-lo-gou", "logo": "logo-cgss" },
+  { "nom": "CHU", "projet": "Le Mois du Kèr", "ancre": "mois-du-ker", "icone": "coeur" },
+  { "nom": "Association des tabacologues de La Réunion", "projet": "Artrouv lo gou", "ancre": "artrouv-lo-gou", "icone": "feuille" }
+]

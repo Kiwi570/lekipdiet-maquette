@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lékip Diet : directions</title>
+<style>
+/* VOICE : planche de travail, claire, qui laisse parler chaque direction
+   IDEA : un nuancier de studio, trois échantillons de site posés côte à côte
+   PICTURE : le premier écran de chaque direction, dessiné à sa vraie typographie
+   COLOUR and TYPE : fond neutre, chaque échantillon garde ses propres couleurs
+   LAYOUT : trois colonnes qui s'empilent sous 1000 px */
+@font-face{font-family:"Baloo 2";src:url(polices/baloo-2-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Figtree;src:url(polices/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(polices/figtree-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Unbounded;src:url(polices/unbounded-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Manrope;src:url(polices/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(polices/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Caprasimo;src:url(polices/caprasimo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(polices/nunito-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Caveat;src:url(polices/caveat-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--bg:#ecebe6;--ink:#1c1c1a;--mute:#55544f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(4vw,16px) 8px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+header img{width:170px;height:auto}
+header h1{font:700 26px/1.15 Figtree,sans-serif;margin:0}
+header p{margin:4px 0 0;color:var(--mute);max-width:70ch}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:20px max(4vw,16px) 40px}
+@media(max-width:1000px){.grille{grid-template-columns:minmax(0,1fr)}}
+.dir{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.06),0 10px 30px -18px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.etiquette{padding:14px 18px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:1px solid #eee}
+.etiquette b{font-size:18px}.etiquette span{font-size:13px;color:var(--mute)}
+.etiquette .reco{background:#1F6E6F;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:700}
+.ecran{position:relative;aspect-ratio:4/3.1;overflow:hidden;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:11px;gap:8px}
+.nav i{font-style:normal;opacity:.8}
+.nav em{font-style:normal;padding:5px 10px;border-radius:99px;font-weight:700}
+.ecran h2{margin:0;font-size:clamp(30px,3.3vw,44px);line-height:1;text-wrap:balance}
+.ecran p{margin:8px 0 0;font-size:13px;max-width:30ch}
+.btn{display:inline-block;margin-top:12px;padding:9px 16px;border-radius:99px;font-size:13px;font-weight:700}
+.photo{position:absolute;object-fit:cover}
+/* A */
+.a{background:#FBF6EA;color:#13393A;font-family:Figtree}
+.a h2{font-family:"Baloo 2";font-weight:800;line-height:.92}
+.a h2 span{color:#C2245A}
+.a .btn,.a .nav em{background:#C2245A;color:#fff}
+.a .photo{right:18px;bottom:18px;width:46%;height:66%;border-radius:26px;object-position:50% 40%}
+.a .fruit{position:absolute;border-radius:50%}
+.a .info{font-size:11px;margin-top:10px;font-weight:700;color:#1F6E6F}
+/* B */
+.b{background:#0F4445;color:#FBF6EA;font-family:Manrope}
+.b h2{font-family:Unbounded;font-weight:700;text-transform:uppercase;font-size:clamp(24px,2.7vw,36px);line-height:1.02}
+.b h2 span{color:#C8D84A}
+.b .btn,.b .nav em{background:#C8D84A;color:#0F4445}
+.b .masque{position:absolute;right:20px;top:58px;width:44%;height:58%;border-radius:0 0 0 0;clip-path:polygon(0 0,34% 0,34% 70%,100% 70%,100% 100%,0 100%)}
+.b .motif{position:absolute;inset:0;background:url(images/motif-lagon.jpg) center/280px;opacity:.13;mix-blend-mode:screen}
+/* C */
+.c{background:#FFF8EC;color:#2B2340;font-family:"Nunito Sans"}
+.c::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#e9dfd0 1px,transparent 1px),linear-gradient(90deg,#efe5d6 1px,transparent 1px);background-size:100% 16px,64px 100%;opacity:.6}
+.c>*{position:relative}
+.c h2{font-family:Caprasimo;font-weight:400;line-height:1.02}
+.c h2 span{color:#1F6E6F}
+.c .btn,.c .nav em{background:#1F6E6F;color:#fff}
+.c .note{font-family:Caveat;font-weight:600;font-size:20px;color:#C2245A;transform:rotate(-3deg);display:inline-block}
+.c .coeur{position:absolute;right:16px;top:74px;width:42%;height:auto}
+.fiche{padding:16px 18px 20px;display:grid;gap:12px;font-size:14px}
+.nuancier{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.nuancier div{border-radius:10px;padding:34px 7px 6px;font-size:11px;line-height:1.25;border:1px solid rgba(0,0,0,.06)}
+.fiche h3{margin:0;font-size:13px;color:var(--mute);font-weight:700}
+.fiche p,.fiche ol{margin:0}
+.fiche ol{padding-left:18px}
+.fiche li{margin:2px 0}
+.reel{padding:0 max(4vw,16px) 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.reel figure{margin:0;background:#fff;border-radius:14px;overflow:hidden}
+.reel img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.reel figcaption{padding:8px 10px;font-size:13px;color:var(--mute)}
+@media(max-width:700px){.reel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+h2.sec{font:700 18px/1.2 Figtree,sans-serif;margin:0;padding:0 max(4vw,16px) 12px}
+</style>
+</head>
+<body>
+<header>
+  <img src="images/logo.png" alt="Logo Lékip Diet">
+  <div>
+    <h1>Trois directions pour la maquette de Lékip Diet</h1>
+    <p>Chaque échantillon montre le premier écran de l'accueil, à sa vraie typographie, avec les vraies couleurs de la marque (relevées sur le logo et les motifs du site). Les photos sont celles du client.</p>
+  </div>
+</header>
+
+<section class="grille">
+  <!-- A -->
+  <article class="dir">
+    <div class="etiquette"><b>A · Salut zot toute</b><span class="reco">Recommandée</span></div>
+    <div class="ecran a">
+      <div class="nav"><img src="images/logo.png" alt="" style="width:78px"><i>Ki sa nou lé · Nos actions · Nos projets</i><em>Demander une animation</em></div>
+      <div style="max-width:47%">
+        <h2>Salut zot <span>toute&nbsp;!</span></h2>
+        <p>Pour que l'éducation à la santé soit accessible à tous les Réunionnais.</p>
+        <span class="btn">Demander une animation</span>
+        <div class="info">Ateliers · dégustations · vélo à smoothie</div>
+      </div>
+      <img class="photo" src="images/atelier.jpg" alt="Atelier cuisine vu de dessus, nappe à ananas">
+      <span class="fruit" style="width:34px;height:34px;background:#E8C028;right:44%;top:20%"></span>
+      <span class="fruit" style="width:22px;height:22px;background:#B0C038;right:6%;top:24%"></span>
+      <span class="fruit" style="width:16px;height:16px;background:#78C0C8;right:40%;top:30%"></span>
+    </div>
+    <div class="fiche">
+      <p><b>Clair, joyeux, coloré mais tenu.</b> Le crème domine, le lagon rythme deux bandes, la framboise sert aux boutons et à un mot par titre. Les couleurs vives du logo restent dans le logo, les fruits dessinés et les pastilles.</p>
+      <div class="nuancier">
+        <div style="background:#FBF6EA">Crème coco<br>#FBF6EA · fond</div>
+        <div style="background:#1F6E6F;color:#fff">Lagon<br>#1F6E6F · bandes</div>
+        <div style="background:#C2245A;color:#fff">Framboise<br>#C2245A · 5,7:1</div>
+        <div style="background:#13393A;color:#fff">Encre lagon<br>#13393A · texte</div>
+      </div>
+      <h3>Typographie</h3>
+      <p>Titres Baloo 2 ExtraBold (proche du lettrage de leur livret), texte Figtree.</p>
+      <h3>Plan de l'accueil (l'outil d'abord)</h3>
+      <ol>
+        <li>Ouverture : grand titre, vraie photo de l'atelier en grand cadre arrondi, fruits péi dessinés en profondeur</li>
+        <li>« Pour qui ? » : les 5 publics à choisir, la carte se recompose</li>
+        <li>L'approche « Planter des graines » et les trois métiers de l'équipe</li>
+        <li>Les 5 formats, dont le vélo à smoothie animé</li>
+        <li>Les 4 projets, en vraies photos, avec leurs partenaires</li>
+        <li>Le livret « Mange pou ton kèr » (commande simulée)</li>
+        <li>Appel final, contact et lettre d'information</li>
+      </ol>
+      <h3>Idée et animations</h3>
+      <p>Les lettres en blocs de couleur du logo. L'intro les fait tomber et s'emboîter en « LEKIP DIET », l'avocat fait coucou, la page s'ouvre depuis son cœur. Puis : fruits qui flottent en profondeur, roue du vélo qui tourne avec la vitesse du défilement, sélecteur de public, titres par lignes.</p>
+      <h3>Favorite la plus proche</h3>
+      <p>À pas de chien : crème, couleurs franches, un petit geste ludique.</p>
+    </div>
+  </article>
+
+  <!-- B -->
+  <article class="dir">
+    <div class="etiquette"><b>B · Lagon citron</b><span>Graphique et énergique</span></div>
+    <div class="ecran b">
+      <span class="motif"></span>
+      <div class="nav" style="position:relative"><img src="images/logo.png" alt="" style="width:78px;background:#FBF6EA;border-radius:6px;padding:3px"><i>Ki sa nou lé · Nos actions · Nos projets</i><em>Demander une animation</em></div>
+      <img class="photo masque" src="images/atelier.jpg" alt="">
+      <div style="position:relative;max-width:60%">
+        <h2>Salut zot toute. On <span>kultiv</span> nout santé.</h2>
+        <p>Prévention santé, animations diététiques et dépistage, partout à La Réunion.</p>
+        <span class="btn">Demander une animation</span>
+      </div>
+    </div>
+    <div class="fiche">
+      <p><b>Graphique, sportif, plus contrasté.</b> Le lagon profond domine (ouvertures, projets, appel final) ; les sections utiles (formats, livret, formulaire) passent en crème. Le citron sert aux boutons et aux mots forts. Le motif de fruits du site en filigrane.</p>
+      <div class="nuancier">
+        <div style="background:#0F4445;color:#FBF6EA">Lagon nuit<br>#0F4445 · fond</div>
+        <div style="background:#FBF6EA">Crème<br>#FBF6EA · sections utiles</div>
+        <div style="background:#C8D84A;color:#0F4445">Citron<br>#C8D84A · 7,6:1</div>
+        <div style="background:#C2245A;color:#fff">Framboise<br>#C2245A · détails</div>
+      </div>
+      <h3>Typographie</h3>
+      <p>Titres Unbounded en capitales (large et arrondie), texte Manrope.</p>
+      <h3>Plan de l'accueil (magazine)</h3>
+      <ol>
+        <li>Ouverture : la photo de l'atelier dans la forme du « L » du logo, qui s'ouvre jusqu'au plein écran</li>
+        <li>La mission en très grand texte</li>
+        <li>Les publics en mots géants qui filent</li>
+        <li>Les projets en Une : un grand, trois petits</li>
+        <li>Les formats sur fond crème</li>
+        <li>Le livret, puis l'appel final</li>
+      </ol>
+      <h3>Idée et animations</h3>
+      <p>Les formes du logo comme découpes d'images. Masque qui s'ouvre, mots géants qui réagissent à la vitesse, motif de fruits en parallaxe.</p>
+      <h3>Favorite la plus proche</h3>
+      <p>Fit-Tri : deux fonds qui alternent, capitales, un seul système.</p>
+    </div>
+  </article>
+
+  <!-- C -->
+  <article class="dir">
+    <div class="etiquette"><b>C · Kaye recettes</b><span>Doux et pédagogique</span></div>
+    <div class="ecran c">
+      <div class="nav"><img src="images/logo.png" alt="" style="width:78px"><i>Ki sa nou lé · Nos actions · Nos projets</i><em>Demander une animation</em></div>
+      <img class="coeur photo" src="images/livret.jpg" alt="" style="object-fit:cover;object-position:50% 72%;height:54%;border-radius:12px;transform:rotate(2deg)">
+      <div style="max-width:52%">
+        <span class="note">Salut zot toute&nbsp;!</span>
+        <h2>On plante des <span>graines</span> de santé.</h2>
+        <p>Ateliers, dégustations et dépistage pour tous les Réunionnais.</p>
+        <span class="btn">Demander une animation</span>
+      </div>
+    </div>
+    <div class="fiche">
+      <p><b>Doux, éditorial, façon carnet de recettes.</b> Papier clair dominant, rose kèr pour le livret et le Mois du Ker, lagon pour les boutons. Les dessins au trait du livret (le cœur de fruits) deviennent le décor.</p>
+      <div class="nuancier">
+        <div style="background:#FFF8EC">Papier<br>#FFF8EC · fond</div>
+        <div style="background:#F8E4E8">Rose kèr<br>#F8E4E8 · second fond</div>
+        <div style="background:#1F6E6F;color:#fff">Lagon<br>#1F6E6F · 6,0:1</div>
+        <div style="background:#2B2340;color:#fff">Encre<br>#2B2340 · texte</div>
+      </div>
+      <h3>Typographie</h3>
+      <p>Titres Caprasimo (rétro chaleureux), texte Nunito Sans, annotations manuscrites Caveat.</p>
+      <h3>Plan de l'accueil (carnet)</h3>
+      <ol>
+        <li>Ouverture : le cœur de fruits dessiné au trait se trace, titre dessous</li>
+        <li>« Ki sa nou lé » en page de carnet annotée</li>
+        <li>Les formats en fiches recettes</li>
+        <li>Les projets en pages agrafées</li>
+        <li>Le livret, puis l'appel final</li>
+      </ol>
+      <h3>Idée et animations</h3>
+      <p>Le carnet de recettes. Dessins au trait qui se tracent au défilement, fiches qui se retournent, annotations qui s'écrivent.</p>
+      <h3>Favorite la plus proche</h3>
+      <p>Artic : revue éditoriale crème et encre.</p>
+    </div>
+  </article>
+</section>
+
+<h2 class="sec">Ce qui existe vraiment chez le client (photos du site)</h2>
+<section class="reel">
+  <figure><img src="images/atelier.jpg" alt="Atelier cuisine vu de dessus"><figcaption>Atelier culinaire vu de dessus : la plus belle photo, va en grand</figcaption></figure>
+  <figure><img src="images/degustation.jpg" alt="Stand Dégustation"><figcaption>Stand Dégustation (Kultiv nout santé) : en carte moyenne</figcaption></figure>
+  <figure><img src="images/stand.jpg" alt="Stand Artrouv lo gou" style="object-position:50% 30%"><figcaption>Stand Artrouv lo gou, l'équipe en t-shirts citron</figcaption></figure>
+  <figure><img src="images/livret.jpg" alt="Couverture du livret" style="object-position:50% 20%"><figcaption>Livret « Mange pou ton kèr », 15 recettes avec moins de sel</figcaption></figure>
+</section>
+</body>
+</html>

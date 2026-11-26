@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Lékip Diet",
+  "url": "https://lekipdiet-maquette.vercel.app/",
+  "telephone": "+262692626223",
+  "email": "lekipdiet@gmail.com",
+  "areaServed": "La Réunion",
+  "description": "Association réunionnaise de promotion et de prévention santé : animations diététiques, ateliers et dépistage, avec des diététiciens-nutritionnistes, des infirmiers et des enseignants en activité physique adaptée.",
+  "sameAs": ["https://www.instagram.com/lekipdiet/", "https://www.facebook.com/profile.php?id=61553753176569"]
+}

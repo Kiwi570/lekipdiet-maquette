@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nos actions : ateliers, village santé, vélo à smoothie et dépistage</title>
+<meta name="description" content="Les animations de Lékip Diet pour les enfants, le grand public, les seniors, les salariés et les collectivités : ateliers ludiques et culinaires, dégustations, village santé, vélo à smoothie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lekipdiet-maquette.vercel.app/nos-actions">
+<style>:root{--fond:#FBF6EA;--texte:#13393A;--voile-fond:#1F6E6F;--ouverture-fond:#FBF6EA;--menu-fond:#FBF6EA}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lékip Diet">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Nos actions : ateliers, village santé, vélo à smoothie et dépistage">
+<meta property="og:description" content="Les animations de Lékip Diet pour les enfants, le grand public, les seniors, les salariés et les collectivités : ateliers ludiques et culinaires, dégustations, village santé, vélo à smoothie.">
+<meta property="og:url" content="https://lekipdiet-maquette.vercel.app/nos-actions">
+<meta property="og:image" content="https://lekipdiet-maquette.vercel.app/assets/partage/nos-actions-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les animations de Lékip Diet">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"Lékip Diet","url":"https://lekipdiet-maquette.vercel.app/","telephone":"+262692626223","email":"lekipdiet@gmail.com","areaServed":"La Réunion","description":"Association réunionnaise de promotion et de prévention santé : animations diététiques, ateliers et dépistage, avec des diététiciens-nutritionnistes, des infirmiers et des enseignants en activité physique adaptée.","sameAs":["https://www.instagram.com/lekipdiet/","https://www.facebook.com/profile.php?id=61553753176569"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-avocat"><img src="/assets/images/logo/avocat.png" alt="" width="311" height="369"></span><span data-voile-libelle>Nos actions</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-logo" data-ouverture-objet><img class="piece piece--l" src="/assets/images/logo/l.png" alt="" style="left:0.0%;top:21.889%;width:9.259%;height:29.724%" data-piece="l"><img class="piece piece--e" src="/assets/images/logo/e.png" alt="" style="left:11.759%;top:20.968%;width:9.907%;height:62.673%" data-piece="e"><img class="piece piece--d" src="/assets/images/logo/d.png" alt="" style="left:21.204%;top:58.756%;width:16.574%;height:41.244%" data-piece="d"><img class="piece piece--k" src="/assets/images/logo/k.png" alt="" style="left:25.926%;top:19.585%;width:11.481%;height:33.641%" data-piece="k"><img class="piece piece--coeur" src="/assets/images/logo/coeur.png" alt="" style="left:38.241%;top:0.0%;width:7.963%;height:19.124%" data-piece="coeur"><img class="piece piece--i" src="/assets/images/logo/i.png" alt="" style="left:39.167%;top:22.12%;width:4.444%;height:77.88%" data-piece="i"><img class="piece piece--e2" src="/assets/images/logo/e2.png" alt="" style="left:45.741%;top:66.59%;width:9.815%;height:33.41%" data-piece="e2"><img class="piece piece--p" src="/assets/images/logo/p.png" alt="" style="left:46.019%;top:18.433%;width:10.37%;height:34.793%" data-piece="p"><img class="piece piece--t" src="/assets/images/logo/t.png" alt="" style="left:51.296%;top:50.0%;width:14.907%;height:50.0%" data-piece="t"><img class="piece piece--avocat" src="/assets/images/logo/avocat.png" alt="" style="left:71.204%;top:14.516%;width:28.796%;height:85.023%" data-piece="avocat"></div>
+  <p class="ouverture-ligne">Salut zot toute !</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Lékip Diet, accueil">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="132px" alt="" width="240" height="96">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/ki-sa-nou-le" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li><a href="/nos-actions" data-libelle="Nos actions" aria-current="page">Nos actions</a></li><li><a href="/nos-projets" data-libelle="Nos projets">Nos projets</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une animation</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/ki-sa-nou-le" class="menu-lien" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li style="--i:2"><a href="/nos-actions" class="menu-lien" data-libelle="Nos actions" aria-current="page">Nos actions</a></li><li style="--i:3"><a href="/nos-projets" class="menu-lien" data-libelle="Nos projets">Nos projets</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+262692626223">Appeler 0692 62 62 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-nos-actions ecran" id="debut">
+  <div class="ouv-texte">
+    <h1 class="titre-geant titre-lignes" data-anime="gsap"><span class="tl-masque"><span class="tl ">Des animations</span></span><span class="tl-masque"><span class="tl accent">qui donnent envie</span></span></h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime="gsap">Ateliers ludiques ou culinaires, dégustations, village santé, vélo à smoothie et dépistage : pour les enfants, le grand public, les seniors, les salariés et les collectivités.</p>
+    <p class="ouv-actions" data-anime="gsap"><a href="/contact#demande" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une animation</a></p>
+    <p class="info-cle" data-info-cle data-anime="gsap"><span class="info-pastille" aria-hidden="true"></span>5 publics, 6 façons d&#39;animer</p>
+  </div>
+  <ul class="mosaique">
+    <li class="mosaique-tuile mosaique-tuile--1" data-effet="mosaique">
+      <a href="#ateliers-ludiques" data-sans-transition aria-label="Ateliers ludiques"><figure class="media mosaique-photo" data-grok data-iris-centre style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-ateliers-ludiques-960.webp" srcset="/assets/images/grok/format-ateliers-ludiques-640.webp 640w, /assets/images/grok/format-ateliers-ludiques-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><span class="mosaique-nom">Ateliers ludiques</span></a>
+    </li><li class="mosaique-tuile mosaique-tuile--2" data-effet="mosaique">
+      <a href="#ateliers-culinaires" data-sans-transition aria-label="Ateliers culinaires"><figure class="media mosaique-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-atelier-culinaire-960.webp" srcset="/assets/images/grok/format-atelier-culinaire-640.webp 640w, /assets/images/grok/format-atelier-culinaire-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><span class="mosaique-nom">Ateliers culinaires</span></a>
+    </li><li class="mosaique-tuile mosaique-tuile--3" data-effet="mosaique">
+      <a href="#village-sante" data-sans-transition aria-label="Village santé"><figure class="media mosaique-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-village-sante-960.webp" srcset="/assets/images/grok/format-village-sante-640.webp 640w, /assets/images/grok/format-village-sante-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><span class="mosaique-nom">Village santé</span></a>
+    </li><li class="mosaique-tuile mosaique-tuile--4" data-effet="mosaique">
+      <a href="#degustations" data-sans-transition aria-label="Dégustations"><figure class="media mosaique-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stand-degustation-860.webp" srcset="/assets/images/stand-degustation-640.webp 640w, /assets/images/stand-degustation-860.webp 860w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="860" height="1075" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="mosaique-nom">Dégustations</span></a>
+    </li>
+    <li class="mosaique-tuile mosaique-tuile--velo" data-effet="mosaique"><a href="#velo-smoothie" data-sans-transition aria-label="Le vélo à smoothie"><span class="mosaique-velo" data-visuel><svg class="velo-svg" viewBox="0 0 420 300" role="img" aria-label="Vélo à smoothie : en pédalant, on fait tourner le blender">
+  <defs>
+    <linearGradient id="velo-degrade-m" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C2245A"/><stop offset=".55" stop-color="#E8705A"/><stop offset="1" stop-color="#E8C028"/></linearGradient>
+    <clipPath id="velo-bol-m"><path d="M318 96 L 386 96 L 378 196 L 326 196 Z"/></clipPath>
+  </defs>
+  <ellipse cx="210" cy="276" rx="190" ry="10" fill="#13393A" opacity=".08"/>
+  <g stroke="#1F6E6F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M70 268 L 120 196 L 210 196 L 250 268"/>
+    <path d="M120 196 L 150 112 M 150 112 L 210 196 M 210 196 L 236 110"/>
+    <path d="M128 106 L 176 106"/>
+    <path d="M222 108 C 236 92, 258 90, 270 98"/>
+    <path d="M270 98 L 300 196"/>
+  </g>
+  <rect x="122" y="92" width="62" height="16" rx="8" fill="#13393A"/>
+  <g class="velo-roue">
+    <circle cx="80" cy="200" r="66" fill="none" stroke="#13393A" stroke-width="10"/>
+    <circle cx="80" cy="200" r="54" fill="none" stroke="#78C0C8" stroke-width="3"/>
+    <g stroke="#13393A" stroke-width="2.5"><line x1="80" y1="138" x2="80" y2="262"/><line x1="18" y1="200" x2="142" y2="200"/><line x1="36" y1="156" x2="124" y2="244"/><line x1="124" y1="156" x2="36" y2="244"/></g>
+    <circle cx="80" cy="200" r="10" fill="#E8C028"/>
+    <path d="M80 134 A 66 66 0 0 1 146 200" stroke="#D02860" stroke-width="10" fill="none"/>
+  </g>
+  <g class="velo-pedalier">
+    <circle cx="210" cy="196" r="20" fill="#B0C038" stroke="#13393A" stroke-width="5"/>
+    <path d="M210 196 L 236 230 M 210 196 L 184 162" stroke="#13393A" stroke-width="7" stroke-linecap="round"/>
+    <rect x="226" y="226" width="26" height="9" rx="4" fill="#13393A"/><rect x="170" y="156" width="26" height="9" rx="4" fill="#13393A"/>
+  </g>
+  <path d="M300 196 L 300 268 M 268 268 L 340 268" stroke="#1F6E6F" stroke-width="9" stroke-linecap="round"/>
+  <rect x="314" y="196" width="76" height="22" rx="6" fill="#13393A"/>
+  <g clip-path="url(#velo-bol-m)"><rect class="velo-liquide" x="300" y="96" width="100" height="100" fill="url(#velo-degrade-m)"/>
+    <g class="velo-bulles" fill="#fff" opacity=".55"><circle cx="340" cy="180" r="4"/><circle cx="360" cy="168" r="3"/><circle cx="350" cy="150" r="2.5"/></g></g>
+  <path d="M318 96 L 386 96 L 378 196 L 326 196 Z" fill="none" stroke="#13393A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M312 92 L 392 92" stroke="#13393A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M386 120 L 404 120 L 400 170 L 382 170" fill="none" stroke="#13393A" stroke-width="5" stroke-linejoin="round"/>
+  <g class="velo-fruits"><g transform="translate(330 46) scale(.32)"><path d="M50 34 C 40 20, 30 18, 26 6 C 36 12, 44 16, 50 26 C 52 14, 58 6, 66 2 C 64 14, 58 22, 54 32 C 62 24, 72 22, 80 24 C 70 28, 62 32, 56 38 Z" fill="#70A028"/>
+    <ellipse cx="50" cy="66" rx="24" ry="30" fill="#E8C028"/>
+    <path d="M30 50 L 70 86 M 36 42 L 74 76 M 28 64 L 58 94 M 70 50 L 30 86 M 64 42 L 26 76 M 72 64 L 42 94" stroke="#C99A12" stroke-width="2.4" stroke-linecap="round" fill="none"/></g><g transform="translate(362 60) scale(.24)"><path d="M14 30 C 20 66, 50 88, 88 76 C 92 74, 92 70, 88 70 C 56 74, 34 58, 24 28 C 22 22, 14 22, 14 30 Z" fill="#E8C028"/>
+    <path d="M24 30 C 32 56, 52 70, 82 70" stroke="#C99A12" stroke-width="2" fill="none"/>
+    <path d="M14 30 C 12 24, 14 20, 18 20" stroke="#6B4A2E" stroke-width="4" stroke-linecap="round" fill="none"/></g></g>
+</svg></span><span class="mosaique-nom">Le vélo à smoothie</span></a></li>
+  </ul>
+</section>
+<section class="publics conteneur" id="publics">
+  <div class="publics-tete">
+    <h2 class="titre-section" data-anime="lignes">Pour chaque public</h2>
+    <p data-anime>Le public d&#39;abord : on construit l&#39;animation autour de lui.</p>
+  </div>
+  <ol class="publics-liste">
+    <li class="public public--g" id="enfants">
+      <figure class="media public-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/public-enfants-960.webp" srcset="/assets/images/grok/public-enfants-640.webp 640w, /assets/images/grok/public-enfants-960.webp 960w" sizes="(max-width: 760px) 92vw, 26vw" alt="Des mains d&#39;enfant rangent des fruits péi dans des bols colorés" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="public-texte">
+        <p class="panneau-sous" data-anime>De la maternelle au lycée</p>
+        <h3 class="public-titre" data-anime="lignes">Enfants</h3>
+        <p data-anime>Des animations ludiques sur l&#39;alimentation et les produits locaux.</p>
+        <ul class="puces puces--sombre" data-anime="cascade"><li>Alimentation</li><li>Produits locaux</li><li>Petit-déjeuner</li></ul>
+        <ul class="liens-projets" data-anime><li>Déjà fait :</li><li><a href="/nos-projets#kultiv-nout-sante" data-libelle="Nos projets">Kultiv nout santé</a></li><li><a href="/nos-projets#ambassadeurs-sante" data-libelle="Nos projets">Les Ambassadeurs Santé</a></li><li><a href="/nos-projets#mois-du-ker" data-libelle="Nos projets">Le Mois du Kèr</a></li></ul>
+        <p data-anime><a href="/contact?public=enfants#demande" class="bouton" data-libelle="Contact">Demander une animation pour les enfants</a></p>
+      </div>
+    </li><li class="public public--d" id="grand-public">
+      <figure class="media public-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/public-grand-public-960.webp" srcset="/assets/images/grok/public-grand-public-640.webp 640w, /assets/images/grok/public-grand-public-960.webp 960w" sizes="(max-width: 760px) 92vw, 26vw" alt="Un étal de marché couvert, plein de fruits et légumes péi" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="public-texte">
+        <p class="panneau-sous" data-anime>Marchés, quartiers, événements</p>
+        <h3 class="public-titre" data-anime="lignes">Grand public</h3>
+        <p data-anime>Des ateliers sur les marchés, dans les quartiers et lors d&#39;événements.</p>
+        <ul class="puces puces--sombre" data-anime="cascade"><li>Marchés</li><li>Quartiers</li><li>Événements</li></ul>
+        <ul class="liens-projets" data-anime><li>Déjà fait :</li><li><a href="/nos-projets#artrouv-lo-gou" data-libelle="Nos projets">Artrouv lo gou</a></li></ul>
+        <p data-anime><a href="/contact?public=grand-public#demande" class="bouton" data-libelle="Contact">Demander une animation pour le grand public</a></p>
+      </div>
+    </li><li class="public public--g" id="seniors">
+      <figure class="media public-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/public-seniors-960.webp" srcset="/assets/images/grok/public-seniors-640.webp 640w, /assets/images/grok/public-seniors-960.webp 960w" sizes="(max-width: 760px) 92vw, 26vw" alt="Des mains âgées épluchent un chouchou sur une planche en bois" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="public-texte">
+        <p class="panneau-sous" data-anime>Bien vieillir</p>
+        <h3 class="public-titre" data-anime="lignes">Seniors</h3>
+        <p data-anime>Bien vieillir : autonomie, mémoire et plaisir de manger.</p>
+        <ul class="puces puces--sombre" data-anime="cascade"><li>Autonomie</li><li>Mémoire</li><li>Plaisir de manger</li></ul>
+        <p data-anime><a href="/contact?public=seniors#demande" class="bouton" data-libelle="Contact">Demander une animation pour les seniors</a></p>
+      </div>
+    </li><li class="public public--d" id="salaries">
+      <figure class="media public-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/public-salaries-960.webp" srcset="/assets/images/grok/public-salaries-640.webp 640w, /assets/images/grok/public-salaries-960.webp 960w" sizes="(max-width: 760px) 92vw, 26vw" alt="Une table de pause au bureau avec une coupe de fruits et une carafe d&#39;eau" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="public-texte">
+        <p class="panneau-sous" data-anime>En entreprise</p>
+        <h3 class="public-titre" data-anime="lignes">Salariés</h3>
+        <p data-anime>Des ateliers ou des conférences en entreprise, sur le bien-être au travail.</p>
+        <ul class="puces puces--sombre" data-anime="cascade"><li>Ateliers</li><li>Conférences</li><li>Bien-être au travail</li></ul>
+        <p data-anime><a href="/contact?public=salaries#demande" class="bouton" data-libelle="Contact">Demander une animation pour les salariés</a></p>
+      </div>
+    </li><li class="public public--g" id="collectivites">
+      <figure class="media public-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/public-collectivites-960.webp" srcset="/assets/images/grok/public-collectivites-640.webp 640w, /assets/images/grok/public-collectivites-960.webp 960w" sizes="(max-width: 760px) 92vw, 26vw" alt="Un jardin partagé au pied d&#39;immeubles colorés, avec une treille de chouchous" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="public-texte">
+        <p class="panneau-sous" data-anime>Communes et structures partenaires</p>
+        <h3 class="public-titre" data-anime="lignes">Collectivités</h3>
+        <p data-anime>Des projets sur mesure de santé publique et d&#39;éducation alimentaire, notamment avec les contrats locaux de santé (CLS).</p>
+        <ul class="puces puces--sombre" data-anime="cascade"><li>Santé publique</li><li>Éducation alimentaire</li><li>Contrats locaux de santé</li></ul>
+        <ul class="liens-projets" data-anime><li>Déjà fait :</li><li><a href="/nos-projets#kultiv-nout-sante" data-libelle="Nos projets">Kultiv nout santé</a></li><li><a href="/nos-projets#nutrition-marmay" data-libelle="Nos projets">Nutrition Marmay</a></li></ul>
+        <p data-anime><a href="/contact?public=collectivites#demande" class="bouton" data-libelle="Contact">Demander une animation pour une collectivité</a></p>
+      </div>
+    </li>
+  </ol>
+</section>
+<section class="formats-detail bande-lagon" id="formats">
+  <div class="conteneur">
+    <div class="formats-tete">
+      <h2 class="titre-section" data-anime="lignes">Six façons d&#39;animer</h2>
+      <p data-anime>Ils se combinent selon votre public et votre événement.</p>
+    </div>
+    <ul class="formats-grille">
+      <li class="format-carte" id="ateliers-ludiques">
+        <figure class="media format-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-ateliers-ludiques-960.webp" srcset="/assets/images/grok/format-ateliers-ludiques-640.webp 640w, /assets/images/grok/format-ateliers-ludiques-960.webp 960w" sizes="(max-width: 760px) 92vw, 22vw" alt="Un jeu d&#39;atelier : petits pots d&#39;épices à sentir, cartes retournées et un ananas" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3 data-anime="lignes">Ateliers ludiques</h3><p>La théorie, mais en jouant : quiz, tests du goût et de l&#39;odorat, défis.</p>
+        <a href="/contact?format=ateliers-ludiques#demande" class="lien-fleche" data-libelle="Contact">Demander une animation</a>
+      </li><li class="format-carte" id="ateliers-culinaires">
+        <figure class="media format-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-atelier-culinaire-960.webp" srcset="/assets/images/grok/format-atelier-culinaire-640.webp 640w, /assets/images/grok/format-atelier-culinaire-960.webp 960w" sizes="(max-width: 760px) 92vw, 22vw" alt="Des mains tranchent un ananas Victoria, entourées de papaye et de fruits de la passion" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3 data-anime="lignes">Ateliers culinaires</h3><p>On met la main à la pâte, avec des recettes simples.</p>
+        <a href="/contact?format=ateliers-culinaires#demande" class="lien-fleche" data-libelle="Contact">Demander une animation</a>
+      </li><li class="format-carte" id="village-sante">
+        <figure class="media format-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-village-sante-960.webp" srcset="/assets/images/grok/format-village-sante-640.webp 640w, /assets/images/grok/format-village-sante-960.webp 960w" sizes="(max-width: 760px) 92vw, 22vw" alt="Un village santé en plein air : tentes blanches sous de grands arbres" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3 data-anime="lignes">Village santé</h3><p>Plusieurs stands réunis au même endroit, le temps d&#39;un événement.</p>
+        <a href="/contact?format=village-sante#demande" class="lien-fleche" data-libelle="Contact">Demander une animation</a>
+      </li><li class="format-carte" id="degustations">
+        <figure class="media format-photo" data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stand-degustation-860.webp" srcset="/assets/images/stand-degustation-640.webp 640w, /assets/images/stand-degustation-860.webp 860w" sizes="(max-width: 760px) 92vw, 22vw" alt="Stand Dégustation de Kultiv nout santé : fruits péi, féculents et produits laitiers pour composer un petit-déjeuner" width="860" height="1075" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3 data-anime="lignes">Dégustations</h3><p>Goûter pour comprendre : ici, apprendre à composer un petit-déjeuner.</p>
+        <a href="/contact?format=degustations#demande" class="lien-fleche" data-libelle="Contact">Demander une animation</a>
+      </li>
+      <li class="format-carte" id="depistage">
+        <figure class="media format-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/format-depistage-960.webp" srcset="/assets/images/grok/format-depistage-640.webp 640w, /assets/images/grok/format-depistage-960.webp 960w" sizes="(max-width: 760px) 92vw, 22vw" alt="Une table de dépistage : tensiomètre, gants et verre d&#39;eau sous une tente" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3 data-anime="lignes">Dépistage</h3><p>Le dépistage fait partie des actions de Lékip Diet, avec les infirmiers de l&#39;équipe. Dites-nous ce que vous envisagez dans votre demande : nous vous dirons ce qui est possible.</p>
+        <a href="/contact?format=depistage#demande" class="lien-fleche" data-libelle="Contact">Demander une animation</a>
+      </li>
+    </ul>
+  </div>
+  <img class="bande-motif" src="/assets/images/motif-lagon-600.webp" alt="" aria-hidden="true" width="600" height="600" loading="lazy">
+</section>
+<section class="velo conteneur" id="velo-smoothie">
+  <div class="velo-scene" data-effet="velo"><svg class="velo-svg" viewBox="0 0 420 300" role="img" aria-label="Vélo à smoothie : en pédalant, on fait tourner le blender">
+  <defs>
+    <linearGradient id="velo-degrade-b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C2245A"/><stop offset=".55" stop-color="#E8705A"/><stop offset="1" stop-color="#E8C028"/></linearGradient>
+    <clipPath id="velo-bol-b"><path d="M318 96 L 386 96 L 378 196 L 326 196 Z"/></clipPath>
+  </defs>
+  <ellipse cx="210" cy="276" rx="190" ry="10" fill="#13393A" opacity=".08"/>
+  <g stroke="#1F6E6F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M70 268 L 120 196 L 210 196 L 250 268"/>
+    <path d="M120 196 L 150 112 M 150 112 L 210 196 M 210 196 L 236 110"/>
+    <path d="M128 106 L 176 106"/>
+    <path d="M222 108 C 236 92, 258 90, 270 98"/>
+    <path d="M270 98 L 300 196"/>
+  </g>
+  <rect x="122" y="92" width="62" height="16" rx="8" fill="#13393A"/>
+  <g class="velo-roue">
+    <circle cx="80" cy="200" r="66" fill="none" stroke="#13393A" stroke-width="10"/>
+    <circle cx="80" cy="200" r="54" fill="none" stroke="#78C0C8" stroke-width="3"/>
+    <g stroke="#13393A" stroke-width="2.5"><line x1="80" y1="138" x2="80" y2="262"/><line x1="18" y1="200" x2="142" y2="200"/><line x1="36" y1="156" x2="124" y2="244"/><line x1="124" y1="156" x2="36" y2="244"/></g>
+    <circle cx="80" cy="200" r="10" fill="#E8C028"/>
+    <path d="M80 134 A 66 66 0 0 1 146 200" stroke="#D02860" stroke-width="10" fill="none"/>
+  </g>
+  <g class="velo-pedalier">
+    <circle cx="210" cy="196" r="20" fill="#B0C038" stroke="#13393A" stroke-width="5"/>
+    <path d="M210 196 L 236 230 M 210 196 L 184 162" stroke="#13393A" stroke-width="7" stroke-linecap="round"/>
+    <rect x="226" y="226" width="26" height="9" rx="4" fill="#13393A"/><rect x="170" y="156" width="26" height="9" rx="4" fill="#13393A"/>
+  </g>
+  <path d="M300 196 L 300 268 M 268 268 L 340 268" stroke="#1F6E6F" stroke-width="9" stroke-linecap="round"/>
+  <rect x="314" y="196" width="76" height="22" rx="6" fill="#13393A"/>
+  <g clip-path="url(#velo-bol-b)"><rect class="velo-liquide" x="300" y="96" width="100" height="100" fill="url(#velo-degrade-b)"/>
+    <g class="velo-bulles" fill="#fff" opacity=".55"><circle cx="340" cy="180" r="4"/><circle cx="360" cy="168" r="3"/><circle cx="350" cy="150" r="2.5"/></g></g>
+  <path d="M318 96 L 386 96 L 378 196 L 326 196 Z" fill="none" stroke="#13393A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M312 92 L 392 92" stroke="#13393A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M386 120 L 404 120 L 400 170 L 382 170" fill="none" stroke="#13393A" stroke-width="5" stroke-linejoin="round"/>
+  <g class="velo-fruits"><g transform="translate(330 46) scale(.32)"><path d="M50 34 C 40 20, 30 18, 26 6 C 36 12, 44 16, 50 26 C 52 14, 58 6, 66 2 C 64 14, 58 22, 54 32 C 62 24, 72 22, 80 24 C 70 28, 62 32, 56 38 Z" fill="#70A028"/>
+    <ellipse cx="50" cy="66" rx="24" ry="30" fill="#E8C028"/>
+    <path d="M30 50 L 70 86 M 36 42 L 74 76 M 28 64 L 58 94 M 70 50 L 30 86 M 64 42 L 26 76 M 72 64 L 42 94" stroke="#C99A12" stroke-width="2.4" stroke-linecap="round" fill="none"/></g><g transform="translate(362 60) scale(.24)"><path d="M14 30 C 20 66, 50 88, 88 76 C 92 74, 92 70, 88 70 C 56 74, 34 58, 24 28 C 22 22, 14 22, 14 30 Z" fill="#E8C028"/>
+    <path d="M24 30 C 32 56, 52 70, 82 70" stroke="#C99A12" stroke-width="2" fill="none"/>
+    <path d="M14 30 C 12 24, 14 20, 18 20" stroke="#6B4A2E" stroke-width="4" stroke-linecap="round" fill="none"/></g></g>
+</svg></div>
+  <div class="velo-texte">
+    <h2 class="titre-section" data-anime="lignes">Le vélo à smoothie</h2>
+    <p data-anime>On pédale, le blender tourne, et pendant que le smoothie se prépare, on parle fruits, sucre et énergie : de l&#39;éducation nutritionnelle qui se boit.</p>
+    <p class="note" data-anime>Faites défiler : la roue tourne à la vitesse de votre défilement.</p>
+    <p data-anime><a href="/contact?format=velo-smoothie#demande" class="bouton" data-libelle="Contact">Demander une animation</a></p>
+  </div>
+</section>
+<section class="themes conteneur" id="themes">
+  <h2 class="titre-section" data-anime="lignes">Les thèmes abordés</h2>
+  <p data-anime>Tirés de nos projets et de nos ateliers.</p>
+  <ul class="themes-nuage" data-visuel><li class="theme theme--1" data-effet="themes">Alimentation locale</li><li class="theme theme--2" data-effet="themes">Petit-déjeuner</li><li class="theme theme--3" data-effet="themes">Sucre</li><li class="theme theme--4" data-effet="themes">Aliments ultra-transformés</li><li class="theme theme--5" data-effet="themes">Sel et cœur</li><li class="theme theme--1" data-effet="themes">Diabète</li><li class="theme theme--2" data-effet="themes">Obésité</li><li class="theme theme--3" data-effet="themes">Tabac, goût et odorat</li><li class="theme theme--4" data-effet="themes">Bien vieillir</li><li class="theme theme--5" data-effet="themes">Bien-être au travail</li></ul>
+</section>
+<section class="appel bande-lagon" id="appel">
+  <div class="conteneur appel-grille">
+    <div class="appel-texte">
+      <div class="appel-avocat" data-effet="coucou" aria-hidden="true"><img src="/assets/images/logo/avocat.png" alt="" width="311" height="369" loading="lazy"></div>
+      <h2 class="appel-titre" data-anime="lettres">On monte une animation ensemble ?</h2>
+      <p data-anime>Une école, une commune, une entreprise, une structure pour seniors : dites-nous qui, où et quand.</p>
+      <p class="appel-actions" data-anime>
+        <a href="/contact#demande" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Demander une animation</a>
+        <span class="appel-ou">Ou appelez-nous <a href="tel:+262692626223">0692 62 62 23</a></span>
+      </p>
+    </div>
+    <form class="lettre" id="lettre-nos-actions" data-formulaire data-lettre action="#" novalidate>
+  <p class="lettre-titre">La lettre de Lékip Diet</p>
+  <p class="lettre-texte">Actualités et recettes, de temps en temps.</p>
+  <div class="lettre-ligne">
+    <div class="champ"><label for="lettre-nos-actions-email" class="visuellement-cache">Votre adresse e-mail</label><input id="lettre-nos-actions-email" name="email" type="email" autocomplete="email" placeholder="Votre adresse e-mail" required></div>
+    <button type="submit" class="bouton bouton--clair">S&#39;abonner</button>
+  </div>
+  <p class="lettre-donnees">Votre adresse sert seulement à envoyer la lettre. Politique de confidentialité : à compléter.</p>
+  <p data-message-envoi data-texte="Inscription simulée : rien n&#39;a été envoyé. Sur le site final, l&#39;adresse rejoindra la lettre de Lékip Diet." role="status" tabindex="-1" hidden></p>
+</form>
+  </div>
+  <div class="appel-fruits" aria-hidden="true"><svg class="fruit-svg appel-fruit appel-fruit--1" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 34 C 40 20, 30 18, 26 6 C 36 12, 44 16, 50 26 C 52 14, 58 6, 66 2 C 64 14, 58 22, 54 32 C 62 24, 72 22, 80 24 C 70 28, 62 32, 56 38 Z" fill="#70A028"/>
+    <ellipse cx="50" cy="66" rx="24" ry="30" fill="#E8C028"/>
+    <path d="M30 50 L 70 86 M 36 42 L 74 76 M 28 64 L 58 94 M 70 50 L 30 86 M 64 42 L 26 76 M 72 64 L 42 94" stroke="#C99A12" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><svg class="fruit-svg appel-fruit appel-fruit--2" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="56" r="30" fill="#C2245A"/>
+    <g fill="#9E1C48"><circle cx="38" cy="44" r="3"/><circle cx="52" cy="38" r="3"/><circle cx="64" cy="48" r="3"/><circle cx="44" cy="58" r="3"/><circle cx="60" cy="64" r="3"/><circle cx="36" cy="70" r="3"/><circle cx="52" cy="76" r="3"/><circle cx="70" cy="60" r="2.6"/></g>
+    <path d="M50 26 C 50 18, 56 12, 64 10" stroke="#70A028" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M58 16 C 66 6, 80 8, 84 14 C 76 20, 66 20, 58 16 Z" fill="#70A028"/></svg><svg class="fruit-svg appel-fruit appel-fruit--3" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M12 88 C 16 46, 46 14, 90 10 C 86 52, 58 84, 12 88 Z" fill="#70A028"/>
+    <path d="M14 86 C 38 62, 60 38, 86 14" stroke="#B0C038" stroke-width="2.4" fill="none"/></svg></div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="180px" alt="Lékip Diet" width="240" height="96" loading="lazy">
+      <p>Association de promotion et de prévention santé à La Réunion.</p>
+      <p class="pied-marmay">Opérateur Nord de Nutrition Marmay, avec l&#39;ARS La Réunion</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p><a href="tel:+262692626223">0692 62 62 23</a><br><a href="mailto:lekipdiet@gmail.com">lekipdiet@gmail.com</a></p>
+      <p><strong>Nous suivre</strong></p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lekipdiet/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61553753176569" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/ki-sa-nou-le" data-libelle="Ki sa nou lé">Ki sa nou lé</a></li><li><a href="/nos-actions" data-libelle="Nos actions" aria-current="page">Nos actions</a></li><li><a href="/nos-projets" data-libelle="Nos projets">Nos projets</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les demandes, l&#39;inscription à la lettre et la commande du livret sont simulées.</p><p>© Lékip Diet</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+262692626223">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Faire une demande</a>
+</div>
+</body>
+</html>

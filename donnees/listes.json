@@ -1,0 +1,34 @@
+{
+  "facon": [
+    "Partagée",
+    "Joyeuse",
+    "Populaire",
+    "Bienveillante",
+    "Respectueuse des cultures",
+    "Fondée sur les forces de chacun"
+  ],
+  "themes": [
+    "Alimentation locale",
+    "Petit-déjeuner",
+    "Sucre",
+    "Aliments ultra-transformés",
+    "Sel et cœur",
+    "Diabète",
+    "Obésité",
+    "Tabac, goût et odorat",
+    "Bien vieillir",
+    "Bien-être au travail"
+  ],
+  "artrouv": [
+    "Un test du goût et de l'odorat, pour le grand public",
+    "« Nou la test a zot » : un test des connaissances",
+    "« Questions pour un champignon » : des défis",
+    "Un quiz pour les professionnels de santé et les animateurs"
+  ],
+  "ambassadeurs": [
+    "Le collège candidate par e-mail : tous les collèges de l'île peuvent participer.",
+    "Les élèves construisent la charte des ambassadeurs, à partir de ce qu'ils attendent de l'éducation à la santé.",
+    "Ils créent et animent des ateliers pour leurs camarades : alimentation locale, sucre, aliments ultra-transformés, diabète, obésité, petit-déjeuner.",
+    "Chacun reçoit son kit : livret, badges et diplôme."
+  ]
+}
